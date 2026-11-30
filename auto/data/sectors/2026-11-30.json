@@ -1,0 +1,68 @@
+{
+  "date": "2026-11-30",
+  "source": "eastmoney-fflow-daykline",
+  "hs300pct20": 2.424743335690022,
+  "note": "板块低位右侧扫描：120日回撤/20日涨幅/超额/近5日涨停/5日·20日资金。三重条件=低位+资金+情绪。",
+  "rows": [
+    {
+      "sector": "半导体",
+      "code": "BK1036",
+      "drawdown": -29.95441733684101,
+      "pct20": -1.0163776949887338,
+      "excess20": -3.44,
+      "zt5": 66,
+      "fund5": null,
+      "fund20": null,
+      "fundTrend": "—",
+      "pass": [
+        "低位",
+        "情绪"
+      ],
+      "level": 2
+    },
+    {
+      "sector": "通信设备",
+      "code": "BK0448",
+      "drawdown": -24.68797234063736,
+      "pct20": -1.5192460184392427,
+      "excess20": -3.94,
+      "zt5": 34,
+      "fund5": null,
+      "fund20": null,
+      "fundTrend": "—",
+      "pass": [
+        "低位",
+        "情绪"
+      ],
+      "level": 2
+    },
+    {
+      "sector": "电子",
+      "code": "BK1201",
+      "drawdown": -24.343419089545094,
+      "pct20": 0.7298447890073091,
+      "excess20": -1.69,
+      "zt5": 0,
+      "fund5": null,
+      "fund20": null,
+      "fundTrend": "—",
+      "pass": [
+        "低位"
+      ],
+      "level": 1
+    },
+    {
+      "sector": "机械设备",
+      "code": "BK1205",
+      "drawdown": -12.144448037360647,
+      "pct20": 2.27043465729803,
+      "excess20": -0.15,
+      "zt5": 0,
+      "fund5": null,
+      "fund20": null,
+      "fundTrend": "—",
+      "pass": [],
+      "level": 0
+    }
+  ]
+}

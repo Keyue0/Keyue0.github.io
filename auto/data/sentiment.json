@@ -741,10 +741,21 @@
     "limitUp": 417,
     "limitDown": 0,
     "topBoard": 6,
-    "ratio": 28.02,
-    "amount": 19997.94,
-    "upCount": 5099,
-    "downCount": 182,
+    "ratio": 8.49,
+    "amount": 23237.44,
+    "upCount": 4643,
+    "downCount": 547,
+    "sentiment": "亢奋"
+  },
+  {
+    "date": "2026-11-30",
+    "limitUp": 226,
+    "limitDown": 0,
+    "topBoard": 5,
+    "ratio": 8.49,
+    "amount": 23237.44,
+    "upCount": 4643,
+    "downCount": 547,
     "sentiment": "亢奋"
   }
 ]
