@@ -752,10 +752,21 @@
     "limitUp": 226,
     "limitDown": 0,
     "topBoard": 5,
-    "ratio": 8.49,
-    "amount": 23237.44,
-    "upCount": 4643,
-    "downCount": 547,
-    "sentiment": "亢奋"
+    "ratio": 0.42,
+    "amount": 18995.65,
+    "upCount": 1519,
+    "downCount": 3631,
+    "sentiment": "修复"
+  },
+  {
+    "date": "2026-12-01",
+    "limitUp": 65,
+    "limitDown": 16,
+    "topBoard": 5,
+    "ratio": 0.42,
+    "amount": 18995.65,
+    "upCount": 1519,
+    "downCount": 3631,
+    "sentiment": "修复"
   }
 ]

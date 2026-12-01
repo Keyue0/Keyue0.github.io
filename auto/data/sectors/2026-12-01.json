@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-01",
+  "source": "eastmoney-fflow-daykline",
+  "hs300pct20": 1.8309398907921708,
+  "note": "板块低位右侧扫描：120日回撤/20日涨幅/超额/近5日涨停/5日·20日资金。三重条件=低位+资金+情绪。",
+  "rows": [
+    {
+      "sector": "有色金属",
+      "code": "BK0478",
+      "drawdown": -35.48802212629466,
+      "pct20": -3.567691099649299,
+      "excess20": -5.4,
+      "zt5": 0,
+      "fund5": null,
+      "fund20": null,
+      "fundTrend": "—",
+      "pass": [
+        "低位"
+      ],
+      "level": 1
+    },
+    {
+      "sector": "房地产",
+      "code": "BK1202",
+      "drawdown": -0.43280182232345726,
+      "pct20": 0.48737873005655535,
+      "excess20": -1.34,
+      "zt5": 0,
+      "fund5": null,
+      "fund20": null,
+      "fundTrend": "—",
+      "pass": [],
+      "level": 0
+    },
+    {
+      "sector": "食品饮料",
+      "code": "BK0438",
+      "drawdown": -1.625895661084871,
+      "pct20": -1.3518287588537352,
+      "excess20": -3.18,
+      "zt5": 0,
+      "fund5": null,
+      "fund20": null,
+      "fundTrend": "—",
+      "pass": [],
+      "level": 0
+    }
+  ]
+}
