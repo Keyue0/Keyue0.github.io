@@ -109,11 +109,11 @@
     "buy_price": 24.28,
     "stop": 23.06,
     "target": 26.71,
-    "status": "持有中",
-    "sell_date": null,
-    "sell_price": null,
-    "return_pct": null,
-    "days_held": 4,
+    "status": "到期平仓",
+    "sell_date": "2026-11-30",
+    "sell_price": 25.6,
+    "return_pct": 5.44,
+    "days_held": 5,
     "history": [
       {
         "date": "2026-11-27",
@@ -132,7 +132,8 @@
       }
     ],
     "cur_price": 24.38,
-    "cur_pct": 0.41
+    "cur_pct": 0.41,
+    "verdict": "到期平仓（持有 5 日未触发止损/目标）"
   },
   {
     "code": "603386",
@@ -142,11 +143,11 @@
     "buy_price": 17.57,
     "stop": 16.69,
     "target": 19.33,
-    "status": "持有中",
-    "sell_date": null,
-    "sell_price": null,
-    "return_pct": null,
-    "days_held": 4,
+    "status": "到期平仓",
+    "sell_date": "2026-11-30",
+    "sell_price": 18.13,
+    "return_pct": 3.19,
+    "days_held": 5,
     "history": [
       {
         "date": "2026-11-27",
@@ -165,7 +166,8 @@
       }
     ],
     "cur_price": 17.19,
-    "cur_pct": -2.16
+    "cur_pct": -2.16,
+    "verdict": "到期平仓（持有 5 日未触发止损/目标）"
   },
   {
     "code": "002436",
@@ -175,11 +177,11 @@
     "buy_price": 29.05,
     "stop": 27.6,
     "target": 31.96,
-    "status": "持有中",
-    "sell_date": null,
-    "sell_price": null,
-    "return_pct": null,
-    "days_held": 4,
+    "status": "已止盈",
+    "sell_date": "2026-11-30",
+    "sell_price": 33.58,
+    "return_pct": 15.59,
+    "days_held": 5,
     "history": [
       {
         "date": "2026-11-27",
@@ -198,7 +200,8 @@
       }
     ],
     "cur_price": 30.53,
-    "cur_pct": 5.09
+    "cur_pct": 5.09,
+    "verdict": "止盈卖出（收盘价≥目标价 31.96）"
   },
   {
     "code": "300843",
@@ -212,7 +215,7 @@
     "sell_date": null,
     "sell_price": null,
     "return_pct": null,
-    "days_held": 3,
+    "days_held": 4,
     "history": [
       {
         "date": "2026-11-30",
@@ -225,8 +228,8 @@
         "pct": 2.53
       }
     ],
-    "cur_price": 112.65,
-    "cur_pct": 2.53
+    "cur_price": 117.9,
+    "cur_pct": 7.31
   },
   {
     "code": "002281",
@@ -236,11 +239,11 @@
     "buy_price": 105.34,
     "stop": 100.07,
     "target": 115.87,
-    "status": "持有中",
-    "sell_date": null,
-    "sell_price": null,
-    "return_pct": null,
-    "days_held": 2,
+    "status": "已止盈",
+    "sell_date": "2026-11-30",
+    "sell_price": 115.87,
+    "return_pct": 10,
+    "days_held": 3,
     "history": [
       {
         "date": "2026-11-30",
@@ -254,7 +257,8 @@
       }
     ],
     "cur_price": 105.34,
-    "cur_pct": 0
+    "cur_pct": 0,
+    "verdict": "止盈卖出（收盘价≥目标价 115.87）"
   },
   {
     "code": "603306",
@@ -268,7 +272,7 @@
     "sell_date": null,
     "sell_price": null,
     "return_pct": null,
-    "days_held": 2,
+    "days_held": 3,
     "history": [
       {
         "date": "2026-11-30",
@@ -281,8 +285,8 @@
         "pct": 10.01
       }
     ],
-    "cur_price": 47.93,
-    "cur_pct": 0
+    "cur_price": 48.99,
+    "cur_pct": 2.21
   },
   {
     "code": "000831",
@@ -296,16 +300,21 @@
     "sell_date": null,
     "sell_price": null,
     "return_pct": null,
-    "days_held": 1,
+    "days_held": 2,
     "history": [
       {
         "date": "2026-12-01",
         "close": 43.49,
         "pct": 0
+      },
+      {
+        "date": "2026-11-30",
+        "close": 44.02,
+        "pct": 1.22
       }
     ],
-    "cur_price": 43.49,
-    "cur_pct": 0
+    "cur_price": 44.02,
+    "cur_pct": 1.22
   },
   {
     "code": "600392",
@@ -319,16 +328,21 @@
     "sell_date": null,
     "sell_price": null,
     "return_pct": null,
-    "days_held": 1,
+    "days_held": 2,
     "history": [
       {
         "date": "2026-12-01",
         "close": 15.51,
         "pct": 0
+      },
+      {
+        "date": "2026-11-30",
+        "close": 15.89,
+        "pct": 2.45
       }
     ],
-    "cur_price": 15.51,
-    "cur_pct": 0
+    "cur_price": 15.89,
+    "cur_pct": 2.45
   },
   {
     "code": "603739",
@@ -338,20 +352,26 @@
     "buy_price": 13.94,
     "stop": 13.24,
     "target": 15.33,
-    "status": "持有中",
-    "sell_date": null,
-    "sell_price": null,
-    "return_pct": null,
-    "days_held": 1,
+    "status": "已止损",
+    "sell_date": "2026-11-30",
+    "sell_price": 12.98,
+    "return_pct": -6.89,
+    "days_held": 2,
     "history": [
       {
         "date": "2026-12-01",
         "close": 13.94,
         "pct": 0
+      },
+      {
+        "date": "2026-11-30",
+        "close": 12.98,
+        "pct": -6.89
       }
     ],
     "cur_price": 13.94,
-    "cur_pct": 0
+    "cur_pct": 0,
+    "verdict": "止损卖出（收盘价≤止损价 13.24）"
   },
   {
     "code": "000766",
@@ -365,15 +385,89 @@
     "sell_date": null,
     "sell_price": null,
     "return_pct": null,
-    "days_held": 1,
+    "days_held": 2,
     "history": [
       {
         "date": "2026-12-01",
         "close": 12.72,
         "pct": 0
+      },
+      {
+        "date": "2026-11-30",
+        "close": 12.71,
+        "pct": -0.08
       }
     ],
-    "cur_price": 12.72,
+    "cur_price": 12.71,
+    "cur_pct": -0.08
+  },
+  {
+    "code": "000158",
+    "name": "常山北明",
+    "sector": "IT服务Ⅱ",
+    "rec_date": "2026-11-30",
+    "buy_price": 20.33,
+    "stop": 19.31,
+    "target": 22.36,
+    "status": "持有中",
+    "sell_date": null,
+    "sell_price": null,
+    "return_pct": null,
+    "days_held": 1,
+    "history": [
+      {
+        "date": "2026-11-30",
+        "close": 20.33,
+        "pct": 0
+      }
+    ],
+    "cur_price": 20.33,
+    "cur_pct": 0
+  },
+  {
+    "code": "002261",
+    "name": "拓维信息",
+    "sector": "软件开发",
+    "rec_date": "2026-11-30",
+    "buy_price": 30.7,
+    "stop": 29.17,
+    "target": 33.77,
+    "status": "持有中",
+    "sell_date": null,
+    "sell_price": null,
+    "return_pct": null,
+    "days_held": 1,
+    "history": [
+      {
+        "date": "2026-11-30",
+        "close": 30.7,
+        "pct": 0
+      }
+    ],
+    "cur_price": 30.7,
+    "cur_pct": 0
+  },
+  {
+    "code": "002642",
+    "name": "荣联科技",
+    "sector": "IT服务Ⅱ",
+    "rec_date": "2026-11-30",
+    "buy_price": 11.45,
+    "stop": 10.88,
+    "target": 12.6,
+    "status": "持有中",
+    "sell_date": null,
+    "sell_price": null,
+    "return_pct": null,
+    "days_held": 1,
+    "history": [
+      {
+        "date": "2026-11-30",
+        "close": 11.45,
+        "pct": 0
+      }
+    ],
+    "cur_price": 11.45,
     "cur_pct": 0
   }
 ]
