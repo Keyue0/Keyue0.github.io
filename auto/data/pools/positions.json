@@ -1,209 +1,5 @@
 [
   {
-    "code": "002897",
-    "name": "意华股份",
-    "sector": "通信设备",
-    "rec_date": "2026-11-30",
-    "buy_price": 48.03,
-    "stop": 46.59,
-    "target": 53.79,
-    "status": "到期平仓",
-    "sell_date": "2026-12-01",
-    "sell_price": 50.32,
-    "return_pct": 4.77,
-    "days_held": 5,
-    "history": [
-      {
-        "date": "2026-11-30",
-        "close": 48.03,
-        "pct": 0
-      },
-      {
-        "date": "2026-11-27",
-        "close": 48.03,
-        "pct": 10.01
-      },
-      {
-        "date": "2026-12-01",
-        "close": 50.32,
-        "pct": 4.77
-      }
-    ],
-    "cur_price": 50.32,
-    "cur_pct": 4.77,
-    "verdict": "到期平仓（持有 5 日未触发止损/目标）"
-  },
-  {
-    "code": "002119",
-    "name": "康强电子",
-    "sector": "半导体",
-    "rec_date": "2026-11-30",
-    "buy_price": 19.93,
-    "stop": 19.33,
-    "target": 22.32,
-    "status": "到期平仓",
-    "sell_date": "2026-12-01",
-    "sell_price": 19.99,
-    "return_pct": 0.3,
-    "days_held": 5,
-    "history": [
-      {
-        "date": "2026-11-30",
-        "close": 19.93,
-        "pct": 0
-      },
-      {
-        "date": "2026-11-27",
-        "close": 19.93,
-        "pct": 9.99
-      },
-      {
-        "date": "2026-12-01",
-        "close": 19.99,
-        "pct": 0.3
-      }
-    ],
-    "cur_price": 19.99,
-    "cur_pct": 0.3,
-    "verdict": "到期平仓（持有 5 日未触发止损/目标）"
-  },
-  {
-    "code": "002272",
-    "name": "川润股份",
-    "sector": "通用设备",
-    "rec_date": "2026-11-30",
-    "buy_price": 11.84,
-    "stop": 11.48,
-    "target": 13.02,
-    "status": "到期平仓",
-    "sell_date": "2026-12-01",
-    "sell_price": 11.91,
-    "return_pct": 0.59,
-    "days_held": 5,
-    "history": [
-      {
-        "date": "2026-11-30",
-        "close": 11.84,
-        "pct": 0
-      },
-      {
-        "date": "2026-11-27",
-        "close": 11.84,
-        "pct": 10.04
-      },
-      {
-        "date": "2026-12-01",
-        "close": 11.91,
-        "pct": 0.59
-      }
-    ],
-    "cur_price": 11.91,
-    "cur_pct": 0.59,
-    "verdict": "到期平仓（持有 5 日未触发止损/目标）"
-  },
-  {
-    "code": "600520",
-    "name": "三佳科技",
-    "sector": "半导体",
-    "rec_date": "2026-11-27",
-    "buy_price": 24.28,
-    "stop": 23.06,
-    "target": 26.71,
-    "status": "到期平仓",
-    "sell_date": "2026-11-30",
-    "sell_price": 25.6,
-    "return_pct": 5.44,
-    "days_held": 5,
-    "history": [
-      {
-        "date": "2026-11-27",
-        "close": 24.28,
-        "pct": 0
-      },
-      {
-        "date": "2026-11-30",
-        "close": 24.28,
-        "pct": 10.01
-      },
-      {
-        "date": "2026-12-01",
-        "close": 24.38,
-        "pct": 0.41
-      }
-    ],
-    "cur_price": 24.38,
-    "cur_pct": 0.41,
-    "verdict": "到期平仓（持有 5 日未触发止损/目标）"
-  },
-  {
-    "code": "603386",
-    "name": "骏亚科技",
-    "sector": "元件",
-    "rec_date": "2026-11-27",
-    "buy_price": 17.57,
-    "stop": 16.69,
-    "target": 19.33,
-    "status": "到期平仓",
-    "sell_date": "2026-11-30",
-    "sell_price": 18.13,
-    "return_pct": 3.19,
-    "days_held": 5,
-    "history": [
-      {
-        "date": "2026-11-27",
-        "close": 17.57,
-        "pct": 0
-      },
-      {
-        "date": "2026-11-30",
-        "close": 17.57,
-        "pct": 10.02
-      },
-      {
-        "date": "2026-12-01",
-        "close": 17.19,
-        "pct": -2.16
-      }
-    ],
-    "cur_price": 17.19,
-    "cur_pct": -2.16,
-    "verdict": "到期平仓（持有 5 日未触发止损/目标）"
-  },
-  {
-    "code": "002436",
-    "name": "兴森科技",
-    "sector": "元件",
-    "rec_date": "2026-11-27",
-    "buy_price": 29.05,
-    "stop": 27.6,
-    "target": 31.96,
-    "status": "已止盈",
-    "sell_date": "2026-11-30",
-    "sell_price": 33.58,
-    "return_pct": 15.59,
-    "days_held": 5,
-    "history": [
-      {
-        "date": "2026-11-27",
-        "close": 29.05,
-        "pct": 0
-      },
-      {
-        "date": "2026-11-30",
-        "close": 29.05,
-        "pct": 10
-      },
-      {
-        "date": "2026-12-01",
-        "close": 30.53,
-        "pct": 5.09
-      }
-    ],
-    "cur_price": 30.53,
-    "cur_pct": 5.09,
-    "verdict": "止盈卖出（收盘价≥目标价 31.96）"
-  },
-  {
     "code": "300843",
     "name": "胜蓝股份",
     "sector": "消费电子",
@@ -211,11 +7,11 @@
     "buy_price": 109.87,
     "stop": 105.48,
     "target": 120.86,
-    "status": "持有中",
-    "sell_date": null,
-    "sell_price": null,
-    "return_pct": null,
-    "days_held": 4,
+    "status": "到期平仓",
+    "sell_date": "2026-12-02",
+    "sell_price": 112.52,
+    "return_pct": 2.41,
+    "days_held": 5,
     "history": [
       {
         "date": "2026-11-30",
@@ -226,39 +22,16 @@
         "date": "2026-12-01",
         "close": 112.65,
         "pct": 2.53
+      },
+      {
+        "date": "2026-12-02",
+        "close": 112.52,
+        "pct": -2.66
       }
     ],
     "cur_price": 117.9,
-    "cur_pct": 7.31
-  },
-  {
-    "code": "002281",
-    "name": "光迅科技",
-    "sector": "通信设备",
-    "rec_date": "2026-11-30",
-    "buy_price": 105.34,
-    "stop": 100.07,
-    "target": 115.87,
-    "status": "已止盈",
-    "sell_date": "2026-11-30",
-    "sell_price": 115.87,
-    "return_pct": 10,
-    "days_held": 3,
-    "history": [
-      {
-        "date": "2026-11-30",
-        "close": 105.34,
-        "pct": 0
-      },
-      {
-        "date": "2026-12-01",
-        "close": 105.34,
-        "pct": 10
-      }
-    ],
-    "cur_price": 105.34,
-    "cur_pct": 0,
-    "verdict": "止盈卖出（收盘价≥目标价 115.87）"
+    "cur_pct": 7.31,
+    "verdict": "到期平仓（持有 5 日未触发止损/目标）"
   },
   {
     "code": "603306",
@@ -272,7 +45,7 @@
     "sell_date": null,
     "sell_price": null,
     "return_pct": null,
-    "days_held": 3,
+    "days_held": 4,
     "history": [
       {
         "date": "2026-11-30",
@@ -283,10 +56,15 @@
         "date": "2026-12-01",
         "close": 47.93,
         "pct": 10.01
+      },
+      {
+        "date": "2026-12-02",
+        "close": 48.54,
+        "pct": -0.12
       }
     ],
-    "cur_price": 48.99,
-    "cur_pct": 2.21
+    "cur_price": 48.54,
+    "cur_pct": 1.27
   },
   {
     "code": "000831",
@@ -300,7 +78,7 @@
     "sell_date": null,
     "sell_price": null,
     "return_pct": null,
-    "days_held": 2,
+    "days_held": 3,
     "history": [
       {
         "date": "2026-12-01",
@@ -311,10 +89,15 @@
         "date": "2026-11-30",
         "close": 44.02,
         "pct": 1.22
+      },
+      {
+        "date": "2026-12-02",
+        "close": 43.69,
+        "pct": -2.8
       }
     ],
-    "cur_price": 44.02,
-    "cur_pct": 1.22
+    "cur_price": 43.69,
+    "cur_pct": 0.46
   },
   {
     "code": "600392",
@@ -328,7 +111,7 @@
     "sell_date": null,
     "sell_price": null,
     "return_pct": null,
-    "days_held": 2,
+    "days_held": 3,
     "history": [
       {
         "date": "2026-12-01",
@@ -339,39 +122,15 @@
         "date": "2026-11-30",
         "close": 15.89,
         "pct": 2.45
-      }
-    ],
-    "cur_price": 15.89,
-    "cur_pct": 2.45
-  },
-  {
-    "code": "603739",
-    "name": "蔚蓝生物",
-    "sector": "化学制品",
-    "rec_date": "2026-12-01",
-    "buy_price": 13.94,
-    "stop": 13.24,
-    "target": 15.33,
-    "status": "已止损",
-    "sell_date": "2026-11-30",
-    "sell_price": 12.98,
-    "return_pct": -6.89,
-    "days_held": 2,
-    "history": [
-      {
-        "date": "2026-12-01",
-        "close": 13.94,
-        "pct": 0
       },
       {
-        "date": "2026-11-30",
-        "close": 12.98,
-        "pct": -6.89
+        "date": "2026-12-02",
+        "close": 15.55,
+        "pct": -4.78
       }
     ],
-    "cur_price": 13.94,
-    "cur_pct": 0,
-    "verdict": "止损卖出（收盘价≤止损价 13.24）"
+    "cur_price": 15.55,
+    "cur_pct": 0.26
   },
   {
     "code": "000766",
@@ -385,7 +144,7 @@
     "sell_date": null,
     "sell_price": null,
     "return_pct": null,
-    "days_held": 2,
+    "days_held": 3,
     "history": [
       {
         "date": "2026-12-01",
@@ -396,10 +155,15 @@
         "date": "2026-11-30",
         "close": 12.71,
         "pct": -0.08
+      },
+      {
+        "date": "2026-12-02",
+        "close": 12.59,
+        "pct": -3.89
       }
     ],
-    "cur_price": 12.71,
-    "cur_pct": -0.08
+    "cur_price": 12.59,
+    "cur_pct": -1.02
   },
   {
     "code": "000158",
@@ -409,20 +173,26 @@
     "buy_price": 20.33,
     "stop": 19.31,
     "target": 22.36,
-    "status": "持有中",
-    "sell_date": null,
-    "sell_price": null,
-    "return_pct": null,
-    "days_held": 1,
+    "status": "已止盈",
+    "sell_date": "2026-12-02",
+    "sell_price": 22.36,
+    "return_pct": 9.99,
+    "days_held": 2,
     "history": [
       {
         "date": "2026-11-30",
         "close": 20.33,
         "pct": 0
+      },
+      {
+        "date": "2026-12-02",
+        "close": 22.36,
+        "pct": 9.99
       }
     ],
     "cur_price": 20.33,
-    "cur_pct": 0
+    "cur_pct": 0,
+    "verdict": "止盈卖出（收盘价≥目标价 22.36）"
   },
   {
     "code": "002261",
@@ -436,16 +206,21 @@
     "sell_date": null,
     "sell_price": null,
     "return_pct": null,
-    "days_held": 1,
+    "days_held": 2,
     "history": [
       {
         "date": "2026-11-30",
         "close": 30.7,
         "pct": 0
+      },
+      {
+        "date": "2026-12-02",
+        "close": 30.88,
+        "pct": 0.59
       }
     ],
-    "cur_price": 30.7,
-    "cur_pct": 0
+    "cur_price": 30.88,
+    "cur_pct": 0.59
   },
   {
     "code": "002642",
@@ -455,6 +230,35 @@
     "buy_price": 11.45,
     "stop": 10.88,
     "target": 12.6,
+    "status": "已止盈",
+    "sell_date": "2026-12-02",
+    "sell_price": 12.6,
+    "return_pct": 10.04,
+    "days_held": 2,
+    "history": [
+      {
+        "date": "2026-11-30",
+        "close": 11.45,
+        "pct": 0
+      },
+      {
+        "date": "2026-12-02",
+        "close": 12.6,
+        "pct": 10.04
+      }
+    ],
+    "cur_price": 11.45,
+    "cur_pct": 0,
+    "verdict": "止盈卖出（收盘价≥目标价 12.6）"
+  },
+  {
+    "code": "603051",
+    "name": "鹿山新材",
+    "sector": "化学制品",
+    "rec_date": "2026-12-02",
+    "buy_price": 27.2,
+    "stop": 26.11,
+    "target": 29.92,
     "status": "持有中",
     "sell_date": null,
     "sell_price": null,
@@ -462,12 +266,58 @@
     "days_held": 1,
     "history": [
       {
-        "date": "2026-11-30",
-        "close": 11.45,
+        "date": "2026-12-02",
+        "close": 27.2,
         "pct": 0
       }
     ],
-    "cur_price": 11.45,
+    "cur_price": 27.2,
+    "cur_pct": 0
+  },
+  {
+    "code": "002026",
+    "name": "山东威达",
+    "sector": "通用设备",
+    "rec_date": "2026-12-02",
+    "buy_price": 14.62,
+    "stop": 14.03,
+    "target": 16.23,
+    "status": "持有中",
+    "sell_date": null,
+    "sell_price": null,
+    "return_pct": null,
+    "days_held": 1,
+    "history": [
+      {
+        "date": "2026-12-02",
+        "close": 14.62,
+        "pct": 0
+      }
+    ],
+    "cur_price": 14.62,
+    "cur_pct": 0
+  },
+  {
+    "code": "002792",
+    "name": "通宇通讯",
+    "sector": "通信设备",
+    "rec_date": "2026-12-02",
+    "buy_price": 24.92,
+    "stop": 23.92,
+    "target": 27.41,
+    "status": "持有中",
+    "sell_date": null,
+    "sell_price": null,
+    "return_pct": null,
+    "days_held": 1,
+    "history": [
+      {
+        "date": "2026-12-02",
+        "close": 24.92,
+        "pct": 0
+      }
+    ],
+    "cur_price": 24.92,
     "cur_pct": 0
   }
 ]

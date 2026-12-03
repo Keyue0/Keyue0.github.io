@@ -768,5 +768,16 @@
     "upCount": 1519,
     "downCount": 3631,
     "sentiment": "修复"
+  },
+  {
+    "date": "2026-12-02",
+    "limitUp": 85,
+    "limitDown": 0,
+    "topBoard": 6,
+    "ratio": 1.96,
+    "amount": 16282.7,
+    "upCount": 3393,
+    "downCount": 1728,
+    "sentiment": "亢奋"
   }
 ]
