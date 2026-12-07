@@ -790,5 +790,27 @@
     "upCount": 622,
     "downCount": 4627,
     "sentiment": "修复"
+  },
+  {
+    "date": "2026-12-04",
+    "limitUp": 37,
+    "limitDown": 57,
+    "topBoard": 3,
+    "ratio": 0.43,
+    "amount": 15743.19,
+    "upCount": 1560,
+    "downCount": 3593,
+    "sentiment": "冰点"
+  },
+  {
+    "date": "2026-12-07",
+    "limitUp": 51,
+    "limitDown": 42,
+    "topBoard": 4,
+    "ratio": 0.43,
+    "amount": 15743.19,
+    "upCount": 1560,
+    "downCount": 3593,
+    "sentiment": "冰点"
   }
 ]

@@ -1,158 +1,5 @@
 [
   {
-    "code": "603306",
-    "name": "华懋科技",
-    "sector": "汽车零部",
-    "rec_date": "2026-11-30",
-    "buy_price": 47.93,
-    "stop": 45.53,
-    "target": 52.72,
-    "status": "到期平仓",
-    "sell_date": "2026-12-03",
-    "sell_price": 47.26,
-    "return_pct": -1.4,
-    "days_held": 5,
-    "history": [
-      {
-        "date": "2026-11-30",
-        "close": 47.93,
-        "pct": 0
-      },
-      {
-        "date": "2026-12-01",
-        "close": 47.93,
-        "pct": 10.01
-      },
-      {
-        "date": "2026-12-02",
-        "close": 48.54,
-        "pct": -0.12
-      },
-      {
-        "date": "2026-12-03",
-        "close": 47.26,
-        "pct": -2.64
-      }
-    ],
-    "cur_price": 48.54,
-    "cur_pct": 1.27,
-    "verdict": "到期平仓（持有 5 日未触发止损/目标）"
-  },
-  {
-    "code": "000831",
-    "name": "中国稀土",
-    "sector": "小金属",
-    "rec_date": "2026-12-01",
-    "buy_price": 43.49,
-    "stop": 41.53,
-    "target": 47.84,
-    "status": "持有中",
-    "sell_date": null,
-    "sell_price": null,
-    "return_pct": null,
-    "days_held": 4,
-    "history": [
-      {
-        "date": "2026-12-01",
-        "close": 43.49,
-        "pct": 0
-      },
-      {
-        "date": "2026-11-30",
-        "close": 44.02,
-        "pct": 1.22
-      },
-      {
-        "date": "2026-12-02",
-        "close": 43.69,
-        "pct": -2.8
-      },
-      {
-        "date": "2026-12-03",
-        "close": 42.43,
-        "pct": -2.88
-      }
-    ],
-    "cur_price": 42.43,
-    "cur_pct": -2.44
-  },
-  {
-    "code": "600392",
-    "name": "盛和资源",
-    "sector": "小金属",
-    "rec_date": "2026-12-01",
-    "buy_price": 15.51,
-    "stop": 14.81,
-    "target": 17.37,
-    "status": "持有中",
-    "sell_date": null,
-    "sell_price": null,
-    "return_pct": null,
-    "days_held": 4,
-    "history": [
-      {
-        "date": "2026-12-01",
-        "close": 15.51,
-        "pct": 0
-      },
-      {
-        "date": "2026-11-30",
-        "close": 15.89,
-        "pct": 2.45
-      },
-      {
-        "date": "2026-12-02",
-        "close": 15.55,
-        "pct": -4.78
-      },
-      {
-        "date": "2026-12-03",
-        "close": 15.01,
-        "pct": -3.47
-      }
-    ],
-    "cur_price": 15.01,
-    "cur_pct": -3.22
-  },
-  {
-    "code": "000766",
-    "name": "通化金马",
-    "sector": "化学制药",
-    "rec_date": "2026-12-01",
-    "buy_price": 12.72,
-    "stop": 12.15,
-    "target": 13.99,
-    "status": "持有中",
-    "sell_date": null,
-    "sell_price": null,
-    "return_pct": null,
-    "days_held": 4,
-    "history": [
-      {
-        "date": "2026-12-01",
-        "close": 12.72,
-        "pct": 0
-      },
-      {
-        "date": "2026-11-30",
-        "close": 12.71,
-        "pct": -0.08
-      },
-      {
-        "date": "2026-12-02",
-        "close": 12.59,
-        "pct": -3.89
-      },
-      {
-        "date": "2026-12-03",
-        "close": 12.28,
-        "pct": -2.46
-      }
-    ],
-    "cur_price": 12.28,
-    "cur_pct": -3.46
-  },
-  {
     "code": "002261",
     "name": "拓维信息",
     "sector": "软件开发",
@@ -160,11 +7,11 @@
     "buy_price": 30.7,
     "stop": 29.17,
     "target": 33.77,
-    "status": "持有中",
-    "sell_date": null,
-    "sell_price": null,
-    "return_pct": null,
-    "days_held": 3,
+    "status": "到期平仓",
+    "sell_date": "2026-12-07",
+    "sell_price": 33,
+    "return_pct": 7.49,
+    "days_held": 5,
     "history": [
       {
         "date": "2026-11-30",
@@ -180,39 +27,21 @@
         "date": "2026-12-03",
         "close": 31.48,
         "pct": 1.94
-      }
-    ],
-    "cur_price": 31.48,
-    "cur_pct": 2.54
-  },
-  {
-    "code": "603051",
-    "name": "鹿山新材",
-    "sector": "化学制品",
-    "rec_date": "2026-12-02",
-    "buy_price": 27.2,
-    "stop": 26.11,
-    "target": 29.92,
-    "status": "已止损",
-    "sell_date": "2026-12-03",
-    "sell_price": 25.99,
-    "return_pct": -4.45,
-    "days_held": 2,
-    "history": [
-      {
-        "date": "2026-12-02",
-        "close": 27.2,
-        "pct": 0
       },
       {
-        "date": "2026-12-03",
-        "close": 25.99,
-        "pct": -4.45
+        "date": "2026-12-04",
+        "close": 33,
+        "pct": 1.98
+      },
+      {
+        "date": "2026-12-07",
+        "close": 33,
+        "pct": 1.98
       }
     ],
-    "cur_price": 27.2,
-    "cur_pct": 0,
-    "verdict": "止损卖出（收盘价≤止损价 26.11）"
+    "cur_price": 33,
+    "cur_pct": 7.49,
+    "verdict": "到期平仓（持有 5 日未触发止损/目标）"
   },
   {
     "code": "002026",
@@ -226,7 +55,7 @@
     "sell_date": null,
     "sell_price": null,
     "return_pct": null,
-    "days_held": 2,
+    "days_held": 4,
     "history": [
       {
         "date": "2026-12-02",
@@ -237,38 +66,20 @@
         "date": "2026-12-03",
         "close": 16.08,
         "pct": 9.99
-      }
-    ],
-    "cur_price": 16.08,
-    "cur_pct": 9.99
-  },
-  {
-    "code": "002792",
-    "name": "通宇通讯",
-    "sector": "通信设备",
-    "rec_date": "2026-12-02",
-    "buy_price": 24.92,
-    "stop": 23.92,
-    "target": 27.41,
-    "status": "持有中",
-    "sell_date": null,
-    "sell_price": null,
-    "return_pct": null,
-    "days_held": 2,
-    "history": [
-      {
-        "date": "2026-12-02",
-        "close": 24.92,
-        "pct": 0
       },
       {
-        "date": "2026-12-03",
-        "close": 23.94,
-        "pct": -3.93
+        "date": "2026-12-04",
+        "close": 14.47,
+        "pct": -10.01
+      },
+      {
+        "date": "2026-12-07",
+        "close": 14.47,
+        "pct": -10.01
       }
     ],
-    "cur_price": 23.94,
-    "cur_pct": -3.93
+    "cur_price": 14.47,
+    "cur_pct": -1.03
   },
   {
     "code": "002065",
@@ -282,62 +93,26 @@
     "sell_date": null,
     "sell_price": null,
     "return_pct": null,
-    "days_held": 1,
+    "days_held": 3,
     "history": [
       {
         "date": "2026-12-03",
         "close": 7.39,
         "pct": 0
-      }
-    ],
-    "cur_price": 7.39,
-    "cur_pct": 0
-  },
-  {
-    "code": "603232",
-    "name": "格尔软件",
-    "sector": "软件开发",
-    "rec_date": "2026-12-03",
-    "buy_price": 19.37,
-    "stop": 18.4,
-    "target": 21.31,
-    "status": "持有中",
-    "sell_date": null,
-    "sell_price": null,
-    "return_pct": null,
-    "days_held": 1,
-    "history": [
+      },
       {
-        "date": "2026-12-03",
-        "close": 19.37,
-        "pct": 0
-      }
-    ],
-    "cur_price": 19.37,
-    "cur_pct": 0
-  },
-  {
-    "code": "002226",
-    "name": "江南化工",
-    "sector": "化学制品",
-    "rec_date": "2026-12-03",
-    "buy_price": 7.46,
-    "stop": 7.16,
-    "target": 8.36,
-    "status": "持有中",
-    "sell_date": null,
-    "sell_price": null,
-    "return_pct": null,
-    "days_held": 1,
-    "history": [
+        "date": "2026-12-04",
+        "close": 7.99,
+        "pct": 8.71
+      },
       {
-        "date": "2026-12-03",
-        "close": 7.46,
-        "pct": 0
+        "date": "2026-12-07",
+        "close": 7.99,
+        "pct": 8.71
       }
     ],
-    "cur_price": 7.46,
-    "cur_pct": 0
+    "cur_price": 7.99,
+    "cur_pct": 8.12
   },
   {
     "code": "002017",
@@ -351,15 +126,234 @@
     "sell_date": null,
     "sell_price": null,
     "return_pct": null,
-    "days_held": 1,
+    "days_held": 3,
     "history": [
       {
         "date": "2026-12-03",
         "close": 14.08,
         "pct": 0
+      },
+      {
+        "date": "2026-12-04",
+        "close": 14.17,
+        "pct": 2.02
+      },
+      {
+        "date": "2026-12-07",
+        "close": 14.17,
+        "pct": 2.02
       }
     ],
-    "cur_price": 14.08,
+    "cur_price": 14.17,
+    "cur_pct": 0.64
+  },
+  {
+    "code": "603919",
+    "name": "金徽酒",
+    "sector": "白酒Ⅱ",
+    "rec_date": "2026-12-04",
+    "buy_price": 18.92,
+    "stop": 18.16,
+    "target": 21.19,
+    "status": "持有中",
+    "sell_date": null,
+    "sell_price": null,
+    "return_pct": null,
+    "days_held": 2,
+    "history": [
+      {
+        "date": "2026-12-04",
+        "close": 18.92,
+        "pct": 0
+      },
+      {
+        "date": "2026-12-07",
+        "close": 18.92,
+        "pct": 10
+      }
+    ],
+    "cur_price": 18.92,
+    "cur_pct": 0
+  },
+  {
+    "code": "000066",
+    "name": "中国长城",
+    "sector": "计算机设",
+    "rec_date": "2026-12-04",
+    "buy_price": 14.55,
+    "stop": 13.97,
+    "target": 16.01,
+    "status": "持有中",
+    "sell_date": null,
+    "sell_price": null,
+    "return_pct": null,
+    "days_held": 2,
+    "history": [
+      {
+        "date": "2026-12-04",
+        "close": 14.55,
+        "pct": 0
+      },
+      {
+        "date": "2026-12-07",
+        "close": 14.55,
+        "pct": 2.68
+      }
+    ],
+    "cur_price": 14.55,
+    "cur_pct": 0
+  },
+  {
+    "code": "002268",
+    "name": "电科网安",
+    "sector": "计算机设",
+    "rec_date": "2026-12-04",
+    "buy_price": 18.6,
+    "stop": 17.67,
+    "target": 20.09,
+    "status": "持有中",
+    "sell_date": null,
+    "sell_price": null,
+    "return_pct": null,
+    "days_held": 2,
+    "history": [
+      {
+        "date": "2026-12-04",
+        "close": 18.6,
+        "pct": 0
+      },
+      {
+        "date": "2026-12-07",
+        "close": 18.6,
+        "pct": 9.99
+      }
+    ],
+    "cur_price": 18.6,
+    "cur_pct": 0
+  },
+  {
+    "code": "000555",
+    "name": "神州信息",
+    "sector": "IT服务Ⅱ",
+    "rec_date": "2026-12-04",
+    "buy_price": 12.98,
+    "stop": 12.33,
+    "target": 14.28,
+    "status": "持有中",
+    "sell_date": null,
+    "sell_price": null,
+    "return_pct": null,
+    "days_held": 2,
+    "history": [
+      {
+        "date": "2026-12-04",
+        "close": 12.98,
+        "pct": 0
+      },
+      {
+        "date": "2026-12-07",
+        "close": 12.98,
+        "pct": 10
+      }
+    ],
+    "cur_price": 12.98,
+    "cur_pct": 0
+  },
+  {
+    "code": "688489",
+    "name": "三未信安",
+    "sector": "计算机设",
+    "rec_date": "2026-12-04",
+    "buy_price": 47.1,
+    "stop": 44.75,
+    "target": 51.81,
+    "status": "持有中",
+    "sell_date": null,
+    "sell_price": null,
+    "return_pct": null,
+    "days_held": 2,
+    "history": [
+      {
+        "date": "2026-12-04",
+        "close": 47.1,
+        "pct": 0
+      },
+      {
+        "date": "2026-12-07",
+        "close": 47.1,
+        "pct": -5.06
+      }
+    ],
+    "cur_price": 47.1,
+    "cur_pct": 0
+  },
+  {
+    "code": "603038",
+    "name": "华立股份",
+    "sector": "装修建材",
+    "rec_date": "2026-12-07",
+    "buy_price": 14.37,
+    "stop": 13.94,
+    "target": 15.8,
+    "status": "持有中",
+    "sell_date": null,
+    "sell_price": null,
+    "return_pct": null,
+    "days_held": 1,
+    "history": [
+      {
+        "date": "2026-12-07",
+        "close": 14.37,
+        "pct": 0
+      }
+    ],
+    "cur_price": 14.37,
+    "cur_pct": 0
+  },
+  {
+    "code": "000786",
+    "name": "北新建材",
+    "sector": "装修建材",
+    "rec_date": "2026-12-07",
+    "buy_price": 16.24,
+    "stop": 15.75,
+    "target": 17.7,
+    "status": "持有中",
+    "sell_date": null,
+    "sell_price": null,
+    "return_pct": null,
+    "days_held": 1,
+    "history": [
+      {
+        "date": "2026-12-07",
+        "close": 16.24,
+        "pct": 0
+      }
+    ],
+    "cur_price": 16.24,
+    "cur_pct": 0
+  },
+  {
+    "code": "601579",
+    "name": "会稽山",
+    "sector": "非白酒",
+    "rec_date": "2026-12-07",
+    "buy_price": 22.02,
+    "stop": 21.36,
+    "target": 24,
+    "status": "持有中",
+    "sell_date": null,
+    "sell_price": null,
+    "return_pct": null,
+    "days_held": 1,
+    "history": [
+      {
+        "date": "2026-12-07",
+        "close": 22.02,
+        "pct": 0
+      }
+    ],
+    "cur_price": 22.02,
     "cur_pct": 0
   }
 ]

@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-07",
+  "source": "eastmoney-fflow-daykline",
+  "hs300pct20": -1.5285581505432544,
+  "note": "板块低位右侧扫描：120日回撤/20日涨幅/超额/近5日涨停/5日·20日资金。三重条件=低位+资金+情绪。",
+  "rows": [
+    {
+      "sector": "白酒Ⅱ",
+      "code": "BK1277",
+      "drawdown": -43.76266498037716,
+      "pct20": 2.119438836278823,
+      "excess20": 3.65,
+      "zt5": 4,
+      "fund5": null,
+      "fund20": null,
+      "fundTrend": "—",
+      "pass": [
+        "低位",
+        "情绪"
+      ],
+      "level": 2
+    },
+    {
+      "sector": "食品饮料",
+      "code": "BK0438",
+      "drawdown": 0,
+      "pct20": 6.5841189531997815,
+      "excess20": 8.11,
+      "zt5": 0,
+      "fund5": null,
+      "fund20": null,
+      "fundTrend": "—",
+      "pass": [],
+      "level": 0
+    },
+    {
+      "sector": "医药生物",
+      "code": "BK1216",
+      "drawdown": -10.608378482049844,
+      "pct20": -3.131410272176765,
+      "excess20": -1.6,
+      "zt5": 0,
+      "fund5": null,
+      "fund20": null,
+      "fundTrend": "—",
+      "pass": [],
+      "level": 0
+    },
+    {
+      "sector": "交通运输",
+      "code": "BK1210",
+      "drawdown": -6.404243520367671,
+      "pct20": 0.033314287374471084,
+      "excess20": 1.56,
+      "zt5": 0,
+      "fund5": null,
+      "fund20": null,
+      "fundTrend": "—",
+      "pass": [],
+      "level": 0
+    }
+  ]
+}
