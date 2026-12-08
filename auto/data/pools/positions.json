@@ -41,11 +41,11 @@
     "buy_price": 18.92,
     "stop": 18.16,
     "target": 20.81,
-    "status": "持有中",
-    "sell_date": null,
-    "sell_price": null,
-    "return_pct": null,
-    "days_held": 3,
+    "status": "到期平仓",
+    "sell_date": "2026-12-08",
+    "sell_price": 19.25,
+    "return_pct": 1.74,
+    "days_held": 5,
     "history": [
       {
         "date": "2026-12-07",
@@ -59,7 +59,8 @@
       }
     ],
     "cur_price": 19.25,
-    "cur_pct": 1.74
+    "cur_pct": 1.74,
+    "verdict": "到期平仓（持有 5 日未触发止损/目标）"
   },
   {
     "code": "603118",
@@ -73,7 +74,7 @@
     "sell_date": null,
     "sell_price": null,
     "return_pct": null,
-    "days_held": 2,
+    "days_held": 4,
     "history": [
       {
         "date": "2026-12-07",
@@ -101,12 +102,17 @@
     "sell_date": null,
     "sell_price": null,
     "return_pct": null,
-    "days_held": 1,
+    "days_held": 3,
     "history": [
       {
         "date": "2026-12-08",
         "close": 10.3,
         "pct": 0
+      },
+      {
+        "date": "2026-12-07",
+        "close": 10.3,
+        "pct": 10.04
       }
     ],
     "cur_price": 10.3,
@@ -124,15 +130,71 @@
     "sell_date": null,
     "sell_price": null,
     "return_pct": null,
-    "days_held": 1,
+    "days_held": 3,
     "history": [
       {
         "date": "2026-12-08",
         "close": 9.01,
         "pct": 0
+      },
+      {
+        "date": "2026-12-07",
+        "close": 9.01,
+        "pct": 10.01
       }
     ],
     "cur_price": 9.01,
+    "cur_pct": 0
+  },
+  {
+    "code": "301311",
+    "name": "昆船智能",
+    "sector": "通用设备",
+    "rec_date": "2026-12-07",
+    "buy_price": 20.58,
+    "stop": 19.55,
+    "target": 22.64,
+    "status": "持有中",
+    "sell_date": null,
+    "sell_price": null,
+    "return_pct": null,
+    "days_held": 2,
+    "history": [
+      {
+        "date": "2026-12-07",
+        "close": 20.58,
+        "pct": 0
+      },
+      {
+        "date": "2026-12-08",
+        "close": 20.58,
+        "pct": 1.88
+      }
+    ],
+    "cur_price": 20.58,
+    "cur_pct": 0
+  },
+  {
+    "code": "002843",
+    "name": "泰嘉股份",
+    "sector": "通用设备",
+    "rec_date": "2026-12-08",
+    "buy_price": 16.94,
+    "stop": 16.09,
+    "target": 18.63,
+    "status": "持有中",
+    "sell_date": null,
+    "sell_price": null,
+    "return_pct": null,
+    "days_held": 1,
+    "history": [
+      {
+        "date": "2026-12-08",
+        "close": 16.94,
+        "pct": 0
+      }
+    ],
+    "cur_price": 16.94,
     "cur_pct": 0
   }
 ]
