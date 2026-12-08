@@ -1,285 +1,5 @@
 [
   {
-    "code": "002261",
-    "name": "拓维信息",
-    "sector": "软件开发",
-    "rec_date": "2026-11-30",
-    "buy_price": 30.7,
-    "stop": 29.17,
-    "target": 33.77,
-    "status": "到期平仓",
-    "sell_date": "2026-12-07",
-    "sell_price": 33,
-    "return_pct": 7.49,
-    "days_held": 5,
-    "history": [
-      {
-        "date": "2026-11-30",
-        "close": 30.7,
-        "pct": 0
-      },
-      {
-        "date": "2026-12-02",
-        "close": 30.88,
-        "pct": 0.59
-      },
-      {
-        "date": "2026-12-03",
-        "close": 31.48,
-        "pct": 1.94
-      },
-      {
-        "date": "2026-12-04",
-        "close": 33,
-        "pct": 1.98
-      },
-      {
-        "date": "2026-12-07",
-        "close": 33,
-        "pct": 1.98
-      }
-    ],
-    "cur_price": 33,
-    "cur_pct": 7.49,
-    "verdict": "到期平仓（持有 5 日未触发止损/目标）"
-  },
-  {
-    "code": "002065",
-    "name": "东华软件",
-    "sector": "IT服务Ⅱ",
-    "rec_date": "2026-12-03",
-    "buy_price": 7.39,
-    "stop": 7.09,
-    "target": 8.28,
-    "status": "到期平仓",
-    "sell_date": "2026-12-07",
-    "sell_price": 7.99,
-    "return_pct": 8.12,
-    "days_held": 5,
-    "history": [
-      {
-        "date": "2026-12-03",
-        "close": 7.39,
-        "pct": 0
-      },
-      {
-        "date": "2026-12-04",
-        "close": 7.99,
-        "pct": 8.71
-      },
-      {
-        "date": "2026-12-07",
-        "close": 7.99,
-        "pct": 8.71
-      }
-    ],
-    "cur_price": 7.99,
-    "cur_pct": 8.12,
-    "verdict": "到期平仓（持有 5 日未触发止损/目标）"
-  },
-  {
-    "code": "002017",
-    "name": "东信和平",
-    "sector": "通信设备",
-    "rec_date": "2026-12-03",
-    "buy_price": 14.08,
-    "stop": 13.38,
-    "target": 15.49,
-    "status": "到期平仓",
-    "sell_date": "2026-12-07",
-    "sell_price": 14.17,
-    "return_pct": 0.64,
-    "days_held": 5,
-    "history": [
-      {
-        "date": "2026-12-03",
-        "close": 14.08,
-        "pct": 0
-      },
-      {
-        "date": "2026-12-04",
-        "close": 14.17,
-        "pct": 2.02
-      },
-      {
-        "date": "2026-12-07",
-        "close": 14.17,
-        "pct": 2.02
-      }
-    ],
-    "cur_price": 14.17,
-    "cur_pct": 0.64,
-    "verdict": "到期平仓（持有 5 日未触发止损/目标）"
-  },
-  {
-    "code": "603919",
-    "name": "金徽酒",
-    "sector": "白酒Ⅱ",
-    "rec_date": "2026-12-04",
-    "buy_price": 18.92,
-    "stop": 18.16,
-    "target": 21.19,
-    "status": "持有中",
-    "sell_date": null,
-    "sell_price": null,
-    "return_pct": null,
-    "days_held": 4,
-    "history": [
-      {
-        "date": "2026-12-04",
-        "close": 18.92,
-        "pct": 0
-      },
-      {
-        "date": "2026-12-07",
-        "close": 18.92,
-        "pct": 10
-      }
-    ],
-    "cur_price": 18.92,
-    "cur_pct": 0
-  },
-  {
-    "code": "000066",
-    "name": "中国长城",
-    "sector": "计算机设",
-    "rec_date": "2026-12-04",
-    "buy_price": 14.55,
-    "stop": 13.97,
-    "target": 16.01,
-    "status": "持有中",
-    "sell_date": null,
-    "sell_price": null,
-    "return_pct": null,
-    "days_held": 4,
-    "history": [
-      {
-        "date": "2026-12-04",
-        "close": 14.55,
-        "pct": 0
-      },
-      {
-        "date": "2026-12-07",
-        "close": 14.55,
-        "pct": 2.68
-      }
-    ],
-    "cur_price": 14.55,
-    "cur_pct": 0
-  },
-  {
-    "code": "002268",
-    "name": "电科网安",
-    "sector": "计算机设",
-    "rec_date": "2026-12-04",
-    "buy_price": 18.6,
-    "stop": 17.67,
-    "target": 20.09,
-    "status": "持有中",
-    "sell_date": null,
-    "sell_price": null,
-    "return_pct": null,
-    "days_held": 4,
-    "history": [
-      {
-        "date": "2026-12-04",
-        "close": 18.6,
-        "pct": 0
-      },
-      {
-        "date": "2026-12-07",
-        "close": 18.6,
-        "pct": 9.99
-      }
-    ],
-    "cur_price": 18.6,
-    "cur_pct": 0
-  },
-  {
-    "code": "000555",
-    "name": "神州信息",
-    "sector": "IT服务Ⅱ",
-    "rec_date": "2026-12-04",
-    "buy_price": 12.98,
-    "stop": 12.33,
-    "target": 14.28,
-    "status": "持有中",
-    "sell_date": null,
-    "sell_price": null,
-    "return_pct": null,
-    "days_held": 4,
-    "history": [
-      {
-        "date": "2026-12-04",
-        "close": 12.98,
-        "pct": 0
-      },
-      {
-        "date": "2026-12-07",
-        "close": 12.98,
-        "pct": 10
-      }
-    ],
-    "cur_price": 12.98,
-    "cur_pct": 0
-  },
-  {
-    "code": "688489",
-    "name": "三未信安",
-    "sector": "计算机设",
-    "rec_date": "2026-12-04",
-    "buy_price": 47.1,
-    "stop": 44.75,
-    "target": 51.81,
-    "status": "持有中",
-    "sell_date": null,
-    "sell_price": null,
-    "return_pct": null,
-    "days_held": 4,
-    "history": [
-      {
-        "date": "2026-12-04",
-        "close": 47.1,
-        "pct": 0
-      },
-      {
-        "date": "2026-12-07",
-        "close": 47.1,
-        "pct": -5.06
-      }
-    ],
-    "cur_price": 47.1,
-    "cur_pct": 0
-  },
-  {
-    "code": "603038",
-    "name": "华立股份",
-    "sector": "装修建材",
-    "rec_date": "2026-12-07",
-    "buy_price": 14.37,
-    "stop": 13.94,
-    "target": 15.8,
-    "status": "持有中",
-    "sell_date": null,
-    "sell_price": null,
-    "return_pct": null,
-    "days_held": 3,
-    "history": [
-      {
-        "date": "2026-12-07",
-        "close": 14.37,
-        "pct": 0
-      },
-      {
-        "date": "2026-12-04",
-        "close": 14.37,
-        "pct": 10.03
-      }
-    ],
-    "cur_price": 14.37,
-    "cur_pct": 0
-  },
-  {
     "code": "000786",
     "name": "北新建材",
     "sector": "装修建材",
@@ -287,11 +7,11 @@
     "buy_price": 16.24,
     "stop": 15.75,
     "target": 17.7,
-    "status": "持有中",
-    "sell_date": null,
-    "sell_price": null,
-    "return_pct": null,
-    "days_held": 3,
+    "status": "到期平仓",
+    "sell_date": "2026-12-08",
+    "sell_price": 16.58,
+    "return_pct": 2.09,
+    "days_held": 5,
     "history": [
       {
         "date": "2026-12-07",
@@ -302,38 +22,16 @@
         "date": "2026-12-04",
         "close": 16.24,
         "pct": 10.03
-      }
-    ],
-    "cur_price": 16.24,
-    "cur_pct": 0
-  },
-  {
-    "code": "601579",
-    "name": "会稽山",
-    "sector": "非白酒",
-    "rec_date": "2026-12-07",
-    "buy_price": 22.02,
-    "stop": 21.36,
-    "target": 24,
-    "status": "持有中",
-    "sell_date": null,
-    "sell_price": null,
-    "return_pct": null,
-    "days_held": 3,
-    "history": [
-      {
-        "date": "2026-12-07",
-        "close": 22.02,
-        "pct": 0
       },
       {
-        "date": "2026-12-04",
-        "close": 22.02,
-        "pct": 9.99
+        "date": "2026-12-08",
+        "close": 16.58,
+        "pct": 2.09
       }
     ],
-    "cur_price": 22.02,
-    "cur_pct": 0
+    "cur_price": 16.58,
+    "cur_pct": 2.09,
+    "verdict": "到期平仓（持有 5 日未触发止损/目标）"
   },
   {
     "code": "002568",
@@ -347,15 +45,94 @@
     "sell_date": null,
     "sell_price": null,
     "return_pct": null,
-    "days_held": 1,
+    "days_held": 3,
     "history": [
       {
         "date": "2026-12-07",
         "close": 18.92,
         "pct": 0
+      },
+      {
+        "date": "2026-12-08",
+        "close": 19.25,
+        "pct": 1.74
       }
     ],
-    "cur_price": 18.92,
+    "cur_price": 19.25,
+    "cur_pct": 1.74
+  },
+  {
+    "code": "603118",
+    "name": "共进股份",
+    "sector": "通信设备",
+    "rec_date": "2026-12-07",
+    "buy_price": 15.26,
+    "stop": 14.5,
+    "target": 16.79,
+    "status": "持有中",
+    "sell_date": null,
+    "sell_price": null,
+    "return_pct": null,
+    "days_held": 2,
+    "history": [
+      {
+        "date": "2026-12-07",
+        "close": 15.26,
+        "pct": 0
+      },
+      {
+        "date": "2026-12-08",
+        "close": 15.26,
+        "pct": -1.74
+      }
+    ],
+    "cur_price": 15.26,
+    "cur_pct": 0
+  },
+  {
+    "code": "603316",
+    "name": "诚邦股份",
+    "sector": "半导体",
+    "rec_date": "2026-12-08",
+    "buy_price": 10.3,
+    "stop": 9.79,
+    "target": 11.33,
+    "status": "持有中",
+    "sell_date": null,
+    "sell_price": null,
+    "return_pct": null,
+    "days_held": 1,
+    "history": [
+      {
+        "date": "2026-12-08",
+        "close": 10.3,
+        "pct": 0
+      }
+    ],
+    "cur_price": 10.3,
+    "cur_pct": 0
+  },
+  {
+    "code": "603803",
+    "name": "瑞斯康达",
+    "sector": "通信设备",
+    "rec_date": "2026-12-08",
+    "buy_price": 9.01,
+    "stop": 8.56,
+    "target": 9.91,
+    "status": "持有中",
+    "sell_date": null,
+    "sell_price": null,
+    "return_pct": null,
+    "days_held": 1,
+    "history": [
+      {
+        "date": "2026-12-08",
+        "close": 9.01,
+        "pct": 0
+      }
+    ],
+    "cur_price": 9.01,
     "cur_pct": 0
   }
 ]

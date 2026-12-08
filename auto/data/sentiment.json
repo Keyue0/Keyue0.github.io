@@ -807,10 +807,21 @@
     "limitUp": 51,
     "limitDown": 42,
     "topBoard": 4,
-    "ratio": 0.43,
-    "amount": 15743.19,
-    "upCount": 1560,
-    "downCount": 3593,
+    "ratio": 15.87,
+    "amount": 15577.41,
+    "upCount": 4950,
+    "downCount": 312,
     "sentiment": "冰点"
+  },
+  {
+    "date": "2026-12-08",
+    "limitUp": 108,
+    "limitDown": 4,
+    "topBoard": 4,
+    "ratio": 15.87,
+    "amount": 15577.41,
+    "upCount": 4950,
+    "downCount": 312,
+    "sentiment": "亢奋"
   }
 ]
