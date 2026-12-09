@@ -818,10 +818,10 @@
     "limitUp": 108,
     "limitDown": 4,
     "topBoard": 4,
-    "ratio": 15.87,
-    "amount": 15577.41,
-    "upCount": 4950,
-    "downCount": 312,
-    "sentiment": "亢奋"
+    "ratio": 0.24,
+    "amount": 14218.22,
+    "upCount": 1009,
+    "downCount": 4186,
+    "sentiment": "修复"
   }
 ]

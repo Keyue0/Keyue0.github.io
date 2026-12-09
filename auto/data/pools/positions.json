@@ -70,11 +70,11 @@
     "buy_price": 15.26,
     "stop": 14.5,
     "target": 16.79,
-    "status": "持有中",
-    "sell_date": null,
-    "sell_price": null,
-    "return_pct": null,
-    "days_held": 4,
+    "status": "到期平仓",
+    "sell_date": "2026-12-08",
+    "sell_price": 15,
+    "return_pct": -1.7,
+    "days_held": 5,
     "history": [
       {
         "date": "2026-12-07",
@@ -88,7 +88,8 @@
       }
     ],
     "cur_price": 15.26,
-    "cur_pct": 0
+    "cur_pct": 0,
+    "verdict": "到期平仓（持有 5 日未触发止损/目标）"
   },
   {
     "code": "603316",
@@ -98,11 +99,11 @@
     "buy_price": 10.3,
     "stop": 9.79,
     "target": 11.33,
-    "status": "持有中",
-    "sell_date": null,
-    "sell_price": null,
-    "return_pct": null,
-    "days_held": 3,
+    "status": "已止盈",
+    "sell_date": "2026-12-08",
+    "sell_price": 11.33,
+    "return_pct": 10,
+    "days_held": 4,
     "history": [
       {
         "date": "2026-12-08",
@@ -116,7 +117,8 @@
       }
     ],
     "cur_price": 10.3,
-    "cur_pct": 0
+    "cur_pct": 0,
+    "verdict": "止盈卖出（收盘价≥目标价 11.33）"
   },
   {
     "code": "603803",
@@ -130,7 +132,7 @@
     "sell_date": null,
     "sell_price": null,
     "return_pct": null,
-    "days_held": 3,
+    "days_held": 4,
     "history": [
       {
         "date": "2026-12-08",
@@ -143,8 +145,8 @@
         "pct": 10.01
       }
     ],
-    "cur_price": 9.01,
-    "cur_pct": 0
+    "cur_price": 8.72,
+    "cur_pct": -3.22
   },
   {
     "code": "301311",
@@ -154,11 +156,11 @@
     "buy_price": 20.58,
     "stop": 19.55,
     "target": 22.64,
-    "status": "持有中",
-    "sell_date": null,
-    "sell_price": null,
-    "return_pct": null,
-    "days_held": 2,
+    "status": "已止损",
+    "sell_date": "2026-12-08",
+    "sell_price": 18.55,
+    "return_pct": -9.86,
+    "days_held": 3,
     "history": [
       {
         "date": "2026-12-07",
@@ -172,7 +174,8 @@
       }
     ],
     "cur_price": 20.58,
-    "cur_pct": 0
+    "cur_pct": 0,
+    "verdict": "止损卖出（收盘价≤止损价 19.55）"
   },
   {
     "code": "002843",
@@ -186,7 +189,7 @@
     "sell_date": null,
     "sell_price": null,
     "return_pct": null,
-    "days_held": 1,
+    "days_held": 2,
     "history": [
       {
         "date": "2026-12-08",
@@ -194,7 +197,7 @@
         "pct": 0
       }
     ],
-    "cur_price": 16.94,
-    "cur_pct": 0
+    "cur_price": 16.44,
+    "cur_pct": -2.95
   }
 ]
