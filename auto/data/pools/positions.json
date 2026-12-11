@@ -1,33 +1,5 @@
 [
   {
-    "code": "002843",
-    "name": "泰嘉股份",
-    "sector": "通用设备",
-    "rec_date": "2026-12-08",
-    "buy_price": 16.94,
-    "stop": 16.09,
-    "target": 18.63,
-    "status": "持有中",
-    "sell_date": null,
-    "sell_price": null,
-    "return_pct": null,
-    "days_held": 4,
-    "history": [
-      {
-        "date": "2026-12-08",
-        "close": 16.94,
-        "pct": 0
-      },
-      {
-        "date": "2026-12-09",
-        "close": 16.44,
-        "pct": -2.95
-      }
-    ],
-    "cur_price": 16.44,
-    "cur_pct": -2.95
-  },
-  {
     "code": "000592",
     "name": "平潭发展",
     "sector": "林业Ⅱ",
@@ -39,15 +11,48 @@
     "sell_date": null,
     "sell_price": null,
     "return_pct": null,
-    "days_held": 1,
+    "days_held": 3,
     "history": [
       {
         "date": "2026-12-09",
         "close": 6.59,
         "pct": 0
+      },
+      {
+        "date": "2026-12-10",
+        "close": 6.99,
+        "pct": 0.72
+      },
+      {
+        "date": "2026-12-11",
+        "close": 6.99,
+        "pct": 0.72
       }
     ],
-    "cur_price": 6.59,
+    "cur_price": 6.99,
+    "cur_pct": 6.07
+  },
+  {
+    "code": "600149",
+    "name": "廊坊发展",
+    "sector": "电力",
+    "rec_date": "2026-12-11",
+    "buy_price": 4.31,
+    "stop": 4.09,
+    "target": 4.74,
+    "status": "持有中",
+    "sell_date": null,
+    "sell_price": null,
+    "return_pct": null,
+    "days_held": 1,
+    "history": [
+      {
+        "date": "2026-12-11",
+        "close": 4.31,
+        "pct": 0
+      }
+    ],
+    "cur_price": 4.31,
     "cur_pct": 0
   }
 ]
