@@ -7,11 +7,11 @@
     "buy_price": 6.59,
     "stop": 6.26,
     "target": 7.25,
-    "status": "持有中",
-    "sell_date": null,
-    "sell_price": null,
-    "return_pct": null,
-    "days_held": 3,
+    "status": "到期平仓",
+    "sell_date": "2026-12-14",
+    "sell_price": 6.98,
+    "return_pct": 5.92,
+    "days_held": 5,
     "history": [
       {
         "date": "2026-12-09",
@@ -27,10 +27,16 @@
         "date": "2026-12-11",
         "close": 6.99,
         "pct": 0.72
+      },
+      {
+        "date": "2026-12-14",
+        "close": 6.98,
+        "pct": -0.14
       }
     ],
-    "cur_price": 6.99,
-    "cur_pct": 6.07
+    "cur_price": 6.98,
+    "cur_pct": 5.92,
+    "verdict": "到期平仓（持有 5 日未触发止损/目标）"
   },
   {
     "code": "600149",
@@ -44,15 +50,48 @@
     "sell_date": null,
     "sell_price": null,
     "return_pct": null,
-    "days_held": 1,
+    "days_held": 3,
     "history": [
       {
         "date": "2026-12-11",
         "close": 4.31,
         "pct": 0
+      },
+      {
+        "date": "2026-12-14",
+        "close": 4.54,
+        "pct": 5.34
       }
     ],
-    "cur_price": 4.31,
+    "cur_price": 4.54,
+    "cur_pct": 5.34
+  },
+  {
+    "code": "003032",
+    "name": "传智教育",
+    "sector": "汽车",
+    "rec_date": "2026-12-11",
+    "buy_price": 10.02,
+    "stop": 9.52,
+    "target": 11.02,
+    "status": "持有中",
+    "sell_date": null,
+    "sell_price": null,
+    "return_pct": null,
+    "days_held": 2,
+    "history": [
+      {
+        "date": "2026-12-11",
+        "close": 10.02,
+        "pct": 0
+      },
+      {
+        "date": "2026-12-14",
+        "close": 10.02,
+        "pct": 3.62
+      }
+    ],
+    "cur_price": 10.02,
     "cur_pct": 0
   }
 ]
