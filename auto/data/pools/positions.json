@@ -1,72 +1,5 @@
 [
   {
-    "code": "000592",
-    "name": "平潭发展",
-    "sector": "林业Ⅱ",
-    "rec_date": "2026-12-09",
-    "buy_price": 6.59,
-    "stop": 6.26,
-    "target": 7.25,
-    "status": "到期平仓",
-    "sell_date": "2026-12-14",
-    "sell_price": 6.98,
-    "return_pct": 5.92,
-    "days_held": 5,
-    "history": [
-      {
-        "date": "2026-12-09",
-        "close": 6.59,
-        "pct": 0
-      },
-      {
-        "date": "2026-12-10",
-        "close": 6.99,
-        "pct": 0.72
-      },
-      {
-        "date": "2026-12-11",
-        "close": 6.99,
-        "pct": 0.72
-      },
-      {
-        "date": "2026-12-14",
-        "close": 6.98,
-        "pct": -0.14
-      }
-    ],
-    "cur_price": 6.98,
-    "cur_pct": 5.92,
-    "verdict": "到期平仓（持有 5 日未触发止损/目标）"
-  },
-  {
-    "code": "600149",
-    "name": "廊坊发展",
-    "sector": "电力",
-    "rec_date": "2026-12-11",
-    "buy_price": 4.31,
-    "stop": 4.09,
-    "target": 4.74,
-    "status": "持有中",
-    "sell_date": null,
-    "sell_price": null,
-    "return_pct": null,
-    "days_held": 4,
-    "history": [
-      {
-        "date": "2026-12-11",
-        "close": 4.31,
-        "pct": 0
-      },
-      {
-        "date": "2026-12-14",
-        "close": 4.54,
-        "pct": 5.34
-      }
-    ],
-    "cur_price": 4.27,
-    "cur_pct": -0.93
-  },
-  {
     "code": "003032",
     "name": "传智教育",
     "sector": "汽车",
@@ -74,11 +7,11 @@
     "buy_price": 10.02,
     "stop": 9.52,
     "target": 11.02,
-    "status": "持有中",
-    "sell_date": null,
-    "sell_price": null,
-    "return_pct": null,
-    "days_held": 3,
+    "status": "到期平仓",
+    "sell_date": "2026-12-15",
+    "sell_price": 9.9,
+    "return_pct": -1.2,
+    "days_held": 5,
     "history": [
       {
         "date": "2026-12-11",
@@ -89,9 +22,38 @@
         "date": "2026-12-14",
         "close": 10.02,
         "pct": 3.62
+      },
+      {
+        "date": "2026-12-15",
+        "close": 9.9,
+        "pct": -1.2
       }
     ],
-    "cur_price": 9.84,
-    "cur_pct": -1.8
+    "cur_price": 9.9,
+    "cur_pct": -1.2,
+    "verdict": "到期平仓（持有 5 日未触发止损/目标）"
+  },
+  {
+    "code": "600877",
+    "name": "电科芯片",
+    "sector": "半导体",
+    "rec_date": "2026-12-15",
+    "buy_price": 11.32,
+    "stop": 10.75,
+    "target": 12.45,
+    "status": "持有中",
+    "sell_date": null,
+    "sell_price": null,
+    "return_pct": null,
+    "days_held": 1,
+    "history": [
+      {
+        "date": "2026-12-15",
+        "close": 11.32,
+        "pct": 0
+      }
+    ],
+    "cur_price": 11.32,
+    "cur_pct": 0
   }
 ]
