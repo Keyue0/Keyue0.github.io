@@ -862,10 +862,10 @@
     "limitUp": 50,
     "limitDown": 6,
     "topBoard": 6,
-    "ratio": 2.13,
-    "amount": 14895.46,
-    "upCount": 3487,
-    "downCount": 1640,
+    "ratio": 0.39,
+    "amount": 8390.31,
+    "upCount": 1455,
+    "downCount": 3705,
     "sentiment": "修复"
   }
 ]

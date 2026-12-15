@@ -50,7 +50,7 @@
     "sell_date": null,
     "sell_price": null,
     "return_pct": null,
-    "days_held": 3,
+    "days_held": 4,
     "history": [
       {
         "date": "2026-12-11",
@@ -63,8 +63,8 @@
         "pct": 5.34
       }
     ],
-    "cur_price": 4.54,
-    "cur_pct": 5.34
+    "cur_price": 4.27,
+    "cur_pct": -0.93
   },
   {
     "code": "003032",
@@ -78,7 +78,7 @@
     "sell_date": null,
     "sell_price": null,
     "return_pct": null,
-    "days_held": 2,
+    "days_held": 3,
     "history": [
       {
         "date": "2026-12-11",
@@ -91,7 +91,7 @@
         "pct": 3.62
       }
     ],
-    "cur_price": 10.02,
-    "cur_pct": 0
+    "cur_price": 9.84,
+    "cur_pct": -1.8
   }
 ]
