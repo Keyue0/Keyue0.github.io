@@ -41,11 +41,11 @@
     "buy_price": 11.32,
     "stop": 10.75,
     "target": 12.45,
-    "status": "持有中",
-    "sell_date": null,
-    "sell_price": null,
-    "return_pct": null,
-    "days_held": 1,
+    "status": "已止盈",
+    "sell_date": "2026-12-15",
+    "sell_price": 12.45,
+    "return_pct": 9.98,
+    "days_held": 2,
     "history": [
       {
         "date": "2026-12-15",
@@ -54,6 +54,7 @@
       }
     ],
     "cur_price": 11.32,
-    "cur_pct": 0
+    "cur_pct": 0,
+    "verdict": "止盈卖出（收盘价≥目标价 12.45）"
   }
 ]
