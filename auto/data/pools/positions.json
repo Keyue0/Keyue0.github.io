@@ -1,60 +1,25 @@
 [
   {
-    "code": "003032",
-    "name": "传智教育",
-    "sector": "汽车",
-    "rec_date": "2026-12-11",
-    "buy_price": 10.02,
-    "stop": 9.52,
-    "target": 11.02,
-    "status": "到期平仓",
-    "sell_date": "2026-12-15",
-    "sell_price": 9.9,
-    "return_pct": -1.2,
-    "days_held": 5,
+    "code": "000586",
+    "name": "汇源通信",
+    "sector": "通信设备",
+    "rec_date": "2026-12-16",
+    "buy_price": 10.24,
+    "stop": 9.73,
+    "target": 11.26,
+    "status": "持有中",
+    "sell_date": null,
+    "sell_price": null,
+    "return_pct": null,
+    "days_held": 1,
     "history": [
       {
-        "date": "2026-12-11",
-        "close": 10.02,
-        "pct": 0
-      },
-      {
-        "date": "2026-12-14",
-        "close": 10.02,
-        "pct": 3.62
-      },
-      {
-        "date": "2026-12-15",
-        "close": 9.9,
-        "pct": -1.2
-      }
-    ],
-    "cur_price": 9.9,
-    "cur_pct": -1.2,
-    "verdict": "到期平仓（持有 5 日未触发止损/目标）"
-  },
-  {
-    "code": "600877",
-    "name": "电科芯片",
-    "sector": "半导体",
-    "rec_date": "2026-12-15",
-    "buy_price": 11.32,
-    "stop": 10.75,
-    "target": 12.45,
-    "status": "已止盈",
-    "sell_date": "2026-12-15",
-    "sell_price": 12.45,
-    "return_pct": 9.98,
-    "days_held": 2,
-    "history": [
-      {
-        "date": "2026-12-15",
-        "close": 11.32,
+        "date": "2026-12-16",
+        "close": 10.24,
         "pct": 0
       }
     ],
-    "cur_price": 11.32,
-    "cur_pct": 0,
-    "verdict": "止盈卖出（收盘价≥目标价 12.45）"
+    "cur_price": 10.24,
+    "cur_pct": 0
   }
 ]
