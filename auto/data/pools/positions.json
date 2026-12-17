@@ -1,1 +1,30 @@
-[]
+[
+  {
+    "code": "000586",
+    "name": "汇源通信",
+    "sector": "通信设备",
+    "rec_date": "2026-12-16",
+    "buy_price": 11.26,
+    "stop": 10.7,
+    "target": 12.39,
+    "status": "持有中",
+    "sell_date": null,
+    "sell_price": null,
+    "return_pct": null,
+    "days_held": 2,
+    "history": [
+      {
+        "date": "2026-12-16",
+        "close": 11.26,
+        "pct": 0
+      },
+      {
+        "date": "2026-12-17",
+        "close": 11.26,
+        "pct": 9.96
+      }
+    ],
+    "cur_price": 11.26,
+    "cur_pct": 0
+  }
+]
