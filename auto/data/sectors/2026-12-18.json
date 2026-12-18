@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-18",
+  "source": "eastmoney-fflow-daykline",
+  "hs300pct20": 0.9136265131227833,
+  "note": "板块低位右侧扫描：120日回撤/20日涨幅/超额/近5日涨停/5日·20日资金。三重条件=低位+资金+情绪。",
+  "rows": [
+    {
+      "sector": "化学制药",
+      "code": "BK0465",
+      "drawdown": -10.822187066623396,
+      "pct20": 3.409563464281768,
+      "excess20": 2.5,
+      "zt5": 3,
+      "fund5": null,
+      "fund20": null,
+      "fundTrend": "—",
+      "pass": [
+        "情绪"
+      ],
+      "level": 1
+    },
+    {
+      "sector": "公用事业",
+      "code": "BK0427",
+      "drawdown": -1.0805355912178727,
+      "pct20": -0.8204160759871898,
+      "excess20": -1.73,
+      "zt5": 0,
+      "fund5": null,
+      "fund20": null,
+      "fundTrend": "—",
+      "pass": [],
+      "level": 0
+    }
+  ]
+}

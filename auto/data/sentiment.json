@@ -895,10 +895,21 @@
     "limitUp": 48,
     "limitDown": 8,
     "topBoard": 4,
-    "ratio": 1.04,
-    "amount": 13514.17,
-    "upCount": 2585,
-    "downCount": 2479,
+    "ratio": 0.46,
+    "amount": 13466.43,
+    "upCount": 1607,
+    "downCount": 3459,
+    "sentiment": "修复"
+  },
+  {
+    "date": "2026-12-18",
+    "limitUp": 50,
+    "limitDown": 12,
+    "topBoard": 3,
+    "ratio": 0.46,
+    "amount": 13466.43,
+    "upCount": 1607,
+    "downCount": 3459,
     "sentiment": "修复"
   }
 ]
