@@ -11,15 +11,71 @@
     "sell_date": null,
     "sell_price": null,
     "return_pct": null,
-    "days_held": 1,
+    "days_held": 3,
     "history": [
       {
         "date": "2026-12-18",
         "close": 5.7,
         "pct": 0
+      },
+      {
+        "date": "2026-12-21",
+        "close": 5.97,
+        "pct": 4.74
       }
     ],
-    "cur_price": 5.7,
+    "cur_price": 5.97,
+    "cur_pct": 4.74
+  },
+  {
+    "code": "002583",
+    "name": "海能达",
+    "sector": "通信设备",
+    "rec_date": "2026-12-18",
+    "buy_price": 11.28,
+    "stop": 10.72,
+    "target": 12.41,
+    "status": "持有中",
+    "sell_date": null,
+    "sell_price": null,
+    "return_pct": null,
+    "days_held": 2,
+    "history": [
+      {
+        "date": "2026-12-18",
+        "close": 11.28,
+        "pct": 0
+      },
+      {
+        "date": "2026-12-21",
+        "close": 11.28,
+        "pct": 10.05
+      }
+    ],
+    "cur_price": 11.28,
+    "cur_pct": 0
+  },
+  {
+    "code": "003029",
+    "name": "吉大正元",
+    "sector": "软件开发",
+    "rec_date": "2026-12-21",
+    "buy_price": 23.67,
+    "stop": 22.49,
+    "target": 26.04,
+    "status": "持有中",
+    "sell_date": null,
+    "sell_price": null,
+    "return_pct": null,
+    "days_held": 1,
+    "history": [
+      {
+        "date": "2026-12-21",
+        "close": 23.67,
+        "pct": 0
+      }
+    ],
+    "cur_price": 23.67,
     "cur_pct": 0
   }
 ]
