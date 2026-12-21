@@ -7,11 +7,11 @@
     "buy_price": 5.7,
     "stop": 5.42,
     "target": 6.27,
-    "status": "持有中",
-    "sell_date": null,
-    "sell_price": null,
-    "return_pct": null,
-    "days_held": 3,
+    "status": "到期平仓",
+    "sell_date": "2026-12-21",
+    "sell_price": 5.97,
+    "return_pct": 4.74,
+    "days_held": 5,
     "history": [
       {
         "date": "2026-12-18",
@@ -25,7 +25,8 @@
       }
     ],
     "cur_price": 5.97,
-    "cur_pct": 4.74
+    "cur_pct": 4.74,
+    "verdict": "到期平仓（持有 5 日未触发止损/目标）"
   },
   {
     "code": "002583",
@@ -39,7 +40,7 @@
     "sell_date": null,
     "sell_price": null,
     "return_pct": null,
-    "days_held": 2,
+    "days_held": 4,
     "history": [
       {
         "date": "2026-12-18",
@@ -67,12 +68,17 @@
     "sell_date": null,
     "sell_price": null,
     "return_pct": null,
-    "days_held": 1,
+    "days_held": 3,
     "history": [
       {
         "date": "2026-12-21",
         "close": 23.67,
         "pct": 0
+      },
+      {
+        "date": "2026-12-18",
+        "close": 23.67,
+        "pct": 9.99
       }
     ],
     "cur_price": 23.67,
