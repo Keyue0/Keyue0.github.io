@@ -1,1 +1,48 @@
-[]
+[
+  {
+    "code": "002903",
+    "name": "宇环数控",
+    "sector": "通用设备",
+    "rec_date": "2026-12-24",
+    "buy_price": 21.36,
+    "stop": 20.29,
+    "target": 23.5,
+    "status": "持有中",
+    "sell_date": null,
+    "sell_price": null,
+    "return_pct": null,
+    "days_held": 1,
+    "history": [
+      {
+        "date": "2026-12-24",
+        "close": 21.36,
+        "pct": 0
+      }
+    ],
+    "cur_price": 21.36,
+    "cur_pct": 0
+  },
+  {
+    "code": "603337",
+    "name": "杰克科技",
+    "sector": "专用设备",
+    "rec_date": "2026-12-24",
+    "buy_price": 46.22,
+    "stop": 43.91,
+    "target": 50.84,
+    "status": "持有中",
+    "sell_date": null,
+    "sell_price": null,
+    "return_pct": null,
+    "days_held": 1,
+    "history": [
+      {
+        "date": "2026-12-24",
+        "close": 46.22,
+        "pct": 0
+      }
+    ],
+    "cur_price": 46.22,
+    "cur_pct": 0
+  }
+]
