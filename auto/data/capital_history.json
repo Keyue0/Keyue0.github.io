@@ -30771,364 +30771,726 @@
   ],
   "2026-12-24": [
     {
-      "sector": "机械设备",
-      "code": "BK1205",
-      "main": 44.23,
-      "pct": 1.82
+      "sector": "横向通用软件",
+      "code": "BK1448",
+      "main": 14.92,
+      "pct": 1.69
     },
     {
-      "sector": "汽车零部件",
-      "code": "BK0481",
-      "main": 32.69,
-      "pct": 2.63
-    },
-    {
-      "sector": "汽车",
-      "code": "BK1211",
-      "main": 30.73,
-      "pct": 2.2
-    },
-    {
-      "sector": "底盘与发动机系统",
-      "code": "BK1526",
-      "main": 22.42,
-      "pct": 3.06
-    },
-    {
-      "sector": "通用设备",
-      "code": "BK0545",
-      "main": 22.23,
-      "pct": 2.35
-    },
-    {
-      "sector": "电子",
-      "code": "BK1201",
-      "main": 20.82,
-      "pct": 1.11
+      "sector": "稀土",
+      "code": "BK1626",
+      "main": 11.64,
+      "pct": 5.12
     },
     {
       "sector": "软件开发",
       "code": "BK0737",
-      "main": 19.13,
-      "pct": 2.06
+      "main": 9.65,
+      "pct": -1.63
     },
     {
-      "sector": "计算机",
-      "code": "BK1207",
-      "main": 18.35,
-      "pct": 1.55
+      "sector": "小金属",
+      "code": "BK1027",
+      "main": 9.29,
+      "pct": -0.31
     },
     {
-      "sector": "数字芯片设计",
-      "code": "BK1331",
-      "main": 17.05,
-      "pct": 1.62
+      "sector": "电池化学品",
+      "code": "BK1302",
+      "main": 5.9,
+      "pct": 1.06
     },
     {
-      "sector": "自动化设备",
-      "code": "BK1237",
-      "main": 16.72,
-      "pct": 3.01
+      "sector": "非银金融",
+      "code": "BK1203",
+      "main": 5.86,
+      "pct": 0.22
     },
     {
-      "sector": "消费电子零部件及组装",
-      "code": "BK1338",
-      "main": 16.5,
-      "pct": 1.3
+      "sector": "电池",
+      "code": "BK1033",
+      "main": 5.57,
+      "pct": 0.14
     },
     {
-      "sector": "横向通用软件",
-      "code": "BK1448",
-      "main": 15.52,
-      "pct": 3.29
+      "sector": "证券Ⅲ",
+      "code": "BK1366",
+      "main": 3.82,
+      "pct": 0.24
     },
     {
-      "sector": "半导体",
-      "code": "BK1036",
-      "main": 15.19,
-      "pct": 1.16
+      "sector": "证券Ⅱ",
+      "code": "BK0473",
+      "main": 3.82,
+      "pct": 0.24
     },
     {
-      "sector": "消费电子",
-      "code": "BK1037",
-      "main": 14.61,
-      "pct": 1.17
+      "sector": "金融控股",
+      "code": "BK1359",
+      "main": 3.09,
+      "pct": 1.26
     },
     {
-      "sector": "金属制品",
-      "code": "BK1396",
-      "main": 13.67,
-      "pct": 3.37
-    },
-    {
-      "sector": "机器人",
-      "code": "BK1408",
-      "main": 11.71,
-      "pct": 4.73
-    },
-    {
-      "sector": "医疗服务",
-      "code": "BK0727",
-      "main": 10.03,
-      "pct": 2.37
-    },
-    {
-      "sector": "医药生物",
-      "code": "BK1216",
-      "main": 9.66,
-      "pct": 0.68
-    },
-    {
-      "sector": "医疗研发外包",
-      "code": "BK1600",
-      "main": 6.78,
-      "pct": 3.51
-    },
-    {
-      "sector": "通信终端及配件",
-      "code": "BK1593",
-      "main": 6.38,
-      "pct": 1.99
-    },
-    {
-      "sector": "机床工具",
-      "code": "BK1395",
-      "main": 5.5,
-      "pct": 4.8
-    },
-    {
-      "sector": "车身附件及饰件",
-      "code": "BK1525",
-      "main": 5.04,
-      "pct": 2.93
-    },
-    {
-      "sector": "贵金属",
-      "code": "BK0732",
-      "main": 4.76,
-      "pct": 2.01
-    },
-    {
-      "sector": "专用设备",
-      "code": "BK0910",
-      "main": 4.27,
-      "pct": 0.85
-    },
-    {
-      "sector": "数字媒体",
-      "code": "BK1221",
-      "main": 4.2,
-      "pct": 1.21
-    },
-    {
-      "sector": "家电零部件Ⅲ",
-      "code": "BK1455",
-      "main": 3.95,
-      "pct": 0.75
-    },
-    {
-      "sector": "家电零部件Ⅱ",
-      "code": "BK1242",
-      "main": 3.95,
-      "pct": 0.75
-    },
-    {
-      "sector": "集成电路制造",
-      "code": "BK1329",
-      "main": 3.89,
-      "pct": 1.75
-    },
-    {
-      "sector": "垂直应用软件",
-      "code": "BK1447",
-      "main": 3.6,
-      "pct": 1.55
-    },
-    {
-      "sector": "其他计算机设备",
-      "code": "BK1446",
-      "main": 3.46,
-      "pct": 1.76
-    },
-    {
-      "sector": "工控设备",
-      "code": "BK1407",
-      "main": 3.41,
-      "pct": 3.36
-    },
-    {
-      "sector": "工程机械器件",
-      "code": "BK1392",
-      "main": 3.2,
-      "pct": 2.87
-    },
-    {
-      "sector": "生物制品",
-      "code": "BK1044",
-      "main": 3.16,
-      "pct": 0.67
-    },
-    {
-      "sector": "计算机设备",
-      "code": "BK0735",
-      "main": 3.15,
-      "pct": 1.5
-    },
-    {
-      "sector": "逆变器",
-      "code": "BK1320",
-      "main": 3.02,
-      "pct": -0.26
-    },
-    {
-      "sector": "其他生物制品",
-      "code": "BK1596",
+      "sector": "磁性材料",
+      "code": "BK1618",
       "main": 3.01,
-      "pct": 1.11
+      "pct": 0.73
     },
     {
-      "sector": "医院",
-      "code": "BK1601",
-      "main": 2.99,
-      "pct": 0.51
+      "sector": "多元金融",
+      "code": "BK0738",
+      "main": 3.01,
+      "pct": -0.17
     },
     {
-      "sector": "电机Ⅲ",
-      "code": "BK1307",
-      "main": 2.86,
-      "pct": 2.04
+      "sector": "军工电子Ⅲ",
+      "code": "BK1386",
+      "main": 2.72,
+      "pct": -2.52
     },
     {
-      "sector": "电机Ⅱ",
-      "code": "BK1030",
-      "main": 2.86,
-      "pct": 2.04
-    },
-    {
-      "sector": "黄金",
-      "code": "BK1617",
-      "main": 2.82,
-      "pct": 1.76
-    },
-    {
-      "sector": "其他汽车零部件",
-      "code": "BK1528",
-      "main": 2.68,
-      "pct": 2.89
-    },
-    {
-      "sector": "仪器仪表",
-      "code": "BK0458",
-      "main": 2.49,
-      "pct": 1.7
-    },
-    {
-      "sector": "农药",
-      "code": "BK1436",
-      "main": 2.44,
-      "pct": -0.54
-    },
-    {
-      "sector": "照明设备Ⅲ",
-      "code": "BK1460",
-      "main": 2.4,
-      "pct": 1.5
-    },
-    {
-      "sector": "照明设备Ⅱ",
-      "code": "BK1245",
-      "main": 2.4,
-      "pct": 1.5
-    },
-    {
-      "sector": "纺织化学制品",
-      "code": "BK1423",
-      "main": 2.27,
-      "pct": 0.96
-    },
-    {
-      "sector": "影视院线",
-      "code": "BK1222",
-      "main": 2.17,
-      "pct": 0.96
-    },
-    {
-      "sector": "纺织服装设备",
-      "code": "BK1401",
-      "main": 2.15,
-      "pct": 2.66
-    },
-    {
-      "sector": "生活用纸",
-      "code": "BK1495",
-      "main": 2.14,
-      "pct": -0.01
+      "sector": "军工电子Ⅱ",
+      "code": "BK1233",
+      "main": 2.72,
+      "pct": -2.52
     },
     {
       "sector": "个护用品",
       "code": "BK1251",
-      "main": 2.12,
-      "pct": -0.04
+      "main": 2.62,
+      "pct": -2.51
     },
     {
-      "sector": "视频媒体",
-      "code": "BK1296",
-      "main": 2.03,
-      "pct": 5.72
+      "sector": "生活用纸",
+      "code": "BK1495",
+      "main": 2.56,
+      "pct": -2.88
     },
     {
-      "sector": "汽车电子电气系统",
-      "code": "BK1529",
-      "main": 2.02,
-      "pct": 1.63
+      "sector": "金属新材料",
+      "code": "BK1288",
+      "main": 2.47,
+      "pct": -1.45
     },
     {
-      "sector": "激光设备",
-      "code": "BK1409",
-      "main": 1.97,
-      "pct": 0.68
+      "sector": "端到端供应链服务",
+      "code": "BK1491",
+      "main": 2.39,
+      "pct": -3.37
     },
     {
-      "sector": "白银",
-      "code": "BK1616",
-      "main": 1.94,
-      "pct": 2.94
+      "sector": "自然景区",
+      "code": "BK1563",
+      "main": 2.38,
+      "pct": -1.09
     },
     {
-      "sector": "娱乐用品",
-      "code": "BK1543",
-      "main": 1.67,
-      "pct": -0.42
+      "sector": "预加工食品",
+      "code": "BK1581",
+      "main": 1.6,
+      "pct": -1.41
     },
     {
-      "sector": "传媒",
-      "code": "BK0486",
-      "main": 1.66,
-      "pct": 0.2
+      "sector": "锂电专用设备",
+      "code": "BK1304",
+      "main": 1.48,
+      "pct": 0.86
     },
     {
-      "sector": "工程机械",
-      "code": "BK0739",
-      "main": 1.56,
-      "pct": 1.63
-    },
-    {
-      "sector": "文娱用品",
-      "code": "BK1266",
-      "main": 1.54,
-      "pct": -0.31
+      "sector": "空调",
+      "code": "BK1450",
+      "main": 1.46,
+      "pct": 0.44
     },
     {
       "sector": "美容护理",
       "code": "BK1035",
-      "main": 1.52,
-      "pct": -0.14
+      "main": 1.42,
+      "pct": -2.5
     },
     {
-      "sector": "其他通用设备",
-      "code": "BK1398",
-      "main": 1.44,
-      "pct": 1.87
+      "sector": "综合环境治理",
+      "code": "BK1391",
+      "main": 1.34,
+      "pct": -3.35
+    },
+    {
+      "sector": "物流",
+      "code": "BK0422",
+      "main": 1.33,
+      "pct": -2.03
+    },
+    {
+      "sector": "蓄电池及其他电池",
+      "code": "BK1306",
+      "main": 1.3,
+      "pct": 0.16
+    },
+    {
+      "sector": "铁路运输",
+      "code": "BK1485",
+      "main": 1.29,
+      "pct": 0.59
+    },
+    {
+      "sector": "铁路公路",
+      "code": "BK0421",
+      "main": 1.28,
+      "pct": -0.5
+    },
+    {
+      "sector": "旅游及景区",
+      "code": "BK1272",
+      "main": 1.27,
+      "pct": -2.1
+    },
+    {
+      "sector": "机床工具",
+      "code": "BK1395",
+      "main": 1.1,
+      "pct": -2.16
+    },
+    {
+      "sector": "其他专业工程",
+      "code": "BK1477",
+      "main": 1.02,
+      "pct": -2.39
+    },
+    {
+      "sector": "白酒Ⅲ",
+      "code": "BK1575",
+      "main": 0.89,
+      "pct": -0.8
+    },
+    {
+      "sector": "白酒Ⅱ",
+      "code": "BK1277",
+      "main": 0.89,
+      "pct": -0.8
+    },
+    {
+      "sector": "食品加工",
+      "code": "BK1280",
+      "main": 0.8,
+      "pct": -2.57
+    },
+    {
+      "sector": "玻璃制造",
+      "code": "BK1461",
+      "main": 0.79,
+      "pct": -0.39
+    },
+    {
+      "sector": "集成电路制造",
+      "code": "BK1329",
+      "main": 0.77,
+      "pct": -0.47
+    },
+    {
+      "sector": "专业工程",
+      "code": "BK1248",
+      "main": 0.76,
+      "pct": -2.07
+    },
+    {
+      "sector": "特种纸",
+      "code": "BK1545",
+      "main": 0.72,
+      "pct": -1.1
+    },
+    {
+      "sector": "摩托车及其他",
+      "code": "BK1263",
+      "main": 0.7,
+      "pct": -2.57
+    },
+    {
+      "sector": "其他汽车零部件",
+      "code": "BK1528",
+      "main": 0.68,
+      "pct": -3.9
+    },
+    {
+      "sector": "摩托车",
+      "code": "BK1521",
+      "main": 0.56,
+      "pct": -3.35
+    },
+    {
+      "sector": "交通运输",
+      "code": "BK1210",
+      "main": 0.54,
+      "pct": -0.79
+    },
+    {
+      "sector": "动物保健Ⅲ",
+      "code": "BK1501",
+      "main": 0.54,
+      "pct": -1.3
+    },
+    {
+      "sector": "动物保健Ⅱ",
+      "code": "BK1254",
+      "main": 0.54,
+      "pct": -1.3
+    },
+    {
+      "sector": "环境治理",
+      "code": "BK1235",
+      "main": 0.51,
+      "pct": -2.54
+    },
+    {
+      "sector": "白色家电",
+      "code": "BK1239",
+      "main": 0.5,
+      "pct": -1.46
+    },
+    {
+      "sector": "高速公路",
+      "code": "BK1483",
+      "main": 0.46,
+      "pct": 0.36
+    },
+    {
+      "sector": "无机盐",
+      "code": "BK1422",
+      "main": 0.37,
+      "pct": -1.39
+    },
+    {
+      "sector": "水力发电",
+      "code": "BK1380",
+      "main": 0.25,
+      "pct": -0.22
+    },
+    {
+      "sector": "中药Ⅲ",
+      "code": "BK1608",
+      "main": 0.21,
+      "pct": -1.6
+    },
+    {
+      "sector": "中药Ⅱ",
+      "code": "BK1040",
+      "main": 0.21,
+      "pct": -1.6
+    },
+    {
+      "sector": "其他专业服务",
+      "code": "BK1567",
+      "main": 0.17,
+      "pct": -3.66
+    },
+    {
+      "sector": "大气治理",
+      "code": "BK1388",
+      "main": 0.15,
+      "pct": -2.94
+    },
+    {
+      "sector": "纺织鞋类制造",
+      "code": "BK1347",
+      "main": 0.14,
+      "pct": 3.45
+    },
+    {
+      "sector": "其他运输设备",
+      "code": "BK1522",
+      "main": 0.14,
+      "pct": -2.05
+    },
+    {
+      "sector": "油气开采Ⅲ",
+      "code": "BK1574",
+      "main": 0.14,
+      "pct": -1.24
+    },
+    {
+      "sector": "油气开采Ⅱ",
+      "code": "BK1276",
+      "main": 0.14,
+      "pct": -1.24
+    },
+    {
+      "sector": "期货",
+      "code": "BK1361",
+      "main": 0.12,
+      "pct": 0.6
+    },
+    {
+      "sector": "疫苗",
+      "code": "BK1598",
+      "main": 0.12,
+      "pct": -1.72
+    },
+    {
+      "sector": "辅料",
+      "code": "BK1348",
+      "main": 0.11,
+      "pct": -1.97
+    }
+  ],
+  "2026-12-25": [
+    {
+      "sector": "横向通用软件",
+      "code": "BK1448",
+      "main": 14.92,
+      "pct": 1.69
+    },
+    {
+      "sector": "稀土",
+      "code": "BK1626",
+      "main": 11.64,
+      "pct": 5.12
+    },
+    {
+      "sector": "软件开发",
+      "code": "BK0737",
+      "main": 9.65,
+      "pct": -1.63
+    },
+    {
+      "sector": "小金属",
+      "code": "BK1027",
+      "main": 9.29,
+      "pct": -0.31
+    },
+    {
+      "sector": "电池化学品",
+      "code": "BK1302",
+      "main": 5.9,
+      "pct": 1.06
+    },
+    {
+      "sector": "非银金融",
+      "code": "BK1203",
+      "main": 5.86,
+      "pct": 0.22
+    },
+    {
+      "sector": "电池",
+      "code": "BK1033",
+      "main": 5.57,
+      "pct": 0.14
+    },
+    {
+      "sector": "证券Ⅲ",
+      "code": "BK1366",
+      "main": 3.82,
+      "pct": 0.24
+    },
+    {
+      "sector": "证券Ⅱ",
+      "code": "BK0473",
+      "main": 3.82,
+      "pct": 0.24
+    },
+    {
+      "sector": "金融控股",
+      "code": "BK1359",
+      "main": 3.09,
+      "pct": 1.26
+    },
+    {
+      "sector": "磁性材料",
+      "code": "BK1618",
+      "main": 3.01,
+      "pct": 0.73
+    },
+    {
+      "sector": "多元金融",
+      "code": "BK0738",
+      "main": 3.01,
+      "pct": -0.17
+    },
+    {
+      "sector": "军工电子Ⅲ",
+      "code": "BK1386",
+      "main": 2.72,
+      "pct": -2.52
+    },
+    {
+      "sector": "军工电子Ⅱ",
+      "code": "BK1233",
+      "main": 2.72,
+      "pct": -2.52
+    },
+    {
+      "sector": "个护用品",
+      "code": "BK1251",
+      "main": 2.62,
+      "pct": -2.51
+    },
+    {
+      "sector": "生活用纸",
+      "code": "BK1495",
+      "main": 2.56,
+      "pct": -2.88
+    },
+    {
+      "sector": "金属新材料",
+      "code": "BK1288",
+      "main": 2.47,
+      "pct": -1.45
+    },
+    {
+      "sector": "端到端供应链服务",
+      "code": "BK1491",
+      "main": 2.39,
+      "pct": -3.37
+    },
+    {
+      "sector": "自然景区",
+      "code": "BK1563",
+      "main": 2.38,
+      "pct": -1.09
+    },
+    {
+      "sector": "预加工食品",
+      "code": "BK1581",
+      "main": 1.6,
+      "pct": -1.41
+    },
+    {
+      "sector": "锂电专用设备",
+      "code": "BK1304",
+      "main": 1.48,
+      "pct": 0.86
+    },
+    {
+      "sector": "空调",
+      "code": "BK1450",
+      "main": 1.46,
+      "pct": 0.44
+    },
+    {
+      "sector": "美容护理",
+      "code": "BK1035",
+      "main": 1.42,
+      "pct": -2.5
+    },
+    {
+      "sector": "综合环境治理",
+      "code": "BK1391",
+      "main": 1.34,
+      "pct": -3.35
+    },
+    {
+      "sector": "物流",
+      "code": "BK0422",
+      "main": 1.33,
+      "pct": -2.03
+    },
+    {
+      "sector": "蓄电池及其他电池",
+      "code": "BK1306",
+      "main": 1.3,
+      "pct": 0.16
+    },
+    {
+      "sector": "铁路运输",
+      "code": "BK1485",
+      "main": 1.29,
+      "pct": 0.59
+    },
+    {
+      "sector": "铁路公路",
+      "code": "BK0421",
+      "main": 1.28,
+      "pct": -0.5
+    },
+    {
+      "sector": "旅游及景区",
+      "code": "BK1272",
+      "main": 1.27,
+      "pct": -2.1
+    },
+    {
+      "sector": "机床工具",
+      "code": "BK1395",
+      "main": 1.1,
+      "pct": -2.16
+    },
+    {
+      "sector": "其他专业工程",
+      "code": "BK1477",
+      "main": 1.02,
+      "pct": -2.39
+    },
+    {
+      "sector": "白酒Ⅲ",
+      "code": "BK1575",
+      "main": 0.89,
+      "pct": -0.8
+    },
+    {
+      "sector": "白酒Ⅱ",
+      "code": "BK1277",
+      "main": 0.89,
+      "pct": -0.8
+    },
+    {
+      "sector": "食品加工",
+      "code": "BK1280",
+      "main": 0.8,
+      "pct": -2.57
+    },
+    {
+      "sector": "玻璃制造",
+      "code": "BK1461",
+      "main": 0.79,
+      "pct": -0.39
+    },
+    {
+      "sector": "集成电路制造",
+      "code": "BK1329",
+      "main": 0.77,
+      "pct": -0.47
+    },
+    {
+      "sector": "专业工程",
+      "code": "BK1248",
+      "main": 0.76,
+      "pct": -2.07
+    },
+    {
+      "sector": "特种纸",
+      "code": "BK1545",
+      "main": 0.72,
+      "pct": -1.1
+    },
+    {
+      "sector": "摩托车及其他",
+      "code": "BK1263",
+      "main": 0.7,
+      "pct": -2.57
+    },
+    {
+      "sector": "其他汽车零部件",
+      "code": "BK1528",
+      "main": 0.68,
+      "pct": -3.9
+    },
+    {
+      "sector": "摩托车",
+      "code": "BK1521",
+      "main": 0.56,
+      "pct": -3.35
+    },
+    {
+      "sector": "交通运输",
+      "code": "BK1210",
+      "main": 0.54,
+      "pct": -0.79
+    },
+    {
+      "sector": "动物保健Ⅲ",
+      "code": "BK1501",
+      "main": 0.54,
+      "pct": -1.3
+    },
+    {
+      "sector": "动物保健Ⅱ",
+      "code": "BK1254",
+      "main": 0.54,
+      "pct": -1.3
+    },
+    {
+      "sector": "环境治理",
+      "code": "BK1235",
+      "main": 0.51,
+      "pct": -2.54
+    },
+    {
+      "sector": "白色家电",
+      "code": "BK1239",
+      "main": 0.5,
+      "pct": -1.46
+    },
+    {
+      "sector": "高速公路",
+      "code": "BK1483",
+      "main": 0.46,
+      "pct": 0.36
+    },
+    {
+      "sector": "无机盐",
+      "code": "BK1422",
+      "main": 0.37,
+      "pct": -1.39
+    },
+    {
+      "sector": "水力发电",
+      "code": "BK1380",
+      "main": 0.25,
+      "pct": -0.22
+    },
+    {
+      "sector": "中药Ⅲ",
+      "code": "BK1608",
+      "main": 0.21,
+      "pct": -1.6
+    },
+    {
+      "sector": "中药Ⅱ",
+      "code": "BK1040",
+      "main": 0.21,
+      "pct": -1.6
+    },
+    {
+      "sector": "其他专业服务",
+      "code": "BK1567",
+      "main": 0.17,
+      "pct": -3.66
+    },
+    {
+      "sector": "大气治理",
+      "code": "BK1388",
+      "main": 0.15,
+      "pct": -2.94
+    },
+    {
+      "sector": "纺织鞋类制造",
+      "code": "BK1347",
+      "main": 0.14,
+      "pct": 3.45
+    },
+    {
+      "sector": "其他运输设备",
+      "code": "BK1522",
+      "main": 0.14,
+      "pct": -2.05
+    },
+    {
+      "sector": "油气开采Ⅲ",
+      "code": "BK1574",
+      "main": 0.14,
+      "pct": -1.24
+    },
+    {
+      "sector": "油气开采Ⅱ",
+      "code": "BK1276",
+      "main": 0.14,
+      "pct": -1.24
+    },
+    {
+      "sector": "期货",
+      "code": "BK1361",
+      "main": 0.12,
+      "pct": 0.6
+    },
+    {
+      "sector": "疫苗",
+      "code": "BK1598",
+      "main": 0.12,
+      "pct": -1.72
+    },
+    {
+      "sector": "辅料",
+      "code": "BK1348",
+      "main": 0.11,
+      "pct": -1.97
     }
   ]
 }

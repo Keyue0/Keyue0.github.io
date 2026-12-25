@@ -7,11 +7,11 @@
     "buy_price": 21.36,
     "stop": 20.29,
     "target": 23.5,
-    "status": "持有中",
-    "sell_date": null,
-    "sell_price": null,
-    "return_pct": null,
-    "days_held": 3,
+    "status": "到期平仓",
+    "sell_date": "2026-12-25",
+    "sell_price": 21.4,
+    "return_pct": 0.19,
+    "days_held": 5,
     "history": [
       {
         "date": "2026-12-24",
@@ -22,10 +22,16 @@
         "date": "2026-12-23",
         "close": 21.36,
         "pct": 9.99
+      },
+      {
+        "date": "2026-12-25",
+        "close": 21.4,
+        "pct": 0.19
       }
     ],
-    "cur_price": 21.36,
-    "cur_pct": 0
+    "cur_price": 21.4,
+    "cur_pct": 0.19,
+    "verdict": "到期平仓（持有 5 日未触发止损/目标）"
   },
   {
     "code": "603337",
@@ -35,11 +41,11 @@
     "buy_price": 46.22,
     "stop": 43.91,
     "target": 50.84,
-    "status": "持有中",
-    "sell_date": null,
-    "sell_price": null,
-    "return_pct": null,
-    "days_held": 3,
+    "status": "到期平仓",
+    "sell_date": "2026-12-25",
+    "sell_price": 44.84,
+    "return_pct": -2.99,
+    "days_held": 5,
     "history": [
       {
         "date": "2026-12-24",
@@ -50,9 +56,43 @@
         "date": "2026-12-23",
         "close": 46.22,
         "pct": 10
+      },
+      {
+        "date": "2026-12-25",
+        "close": 44.84,
+        "pct": -2.99
       }
     ],
-    "cur_price": 46.22,
+    "cur_price": 44.84,
+    "cur_pct": -2.99,
+    "verdict": "到期平仓（持有 5 日未触发止损/目标）"
+  },
+  {
+    "code": "002212",
+    "name": "天融信",
+    "sector": "软件开发",
+    "rec_date": "2026-12-24",
+    "buy_price": 8.47,
+    "stop": 8.05,
+    "target": 9.32,
+    "status": "持有中",
+    "sell_date": null,
+    "sell_price": null,
+    "return_pct": null,
+    "days_held": 2,
+    "history": [
+      {
+        "date": "2026-12-24",
+        "close": 8.47,
+        "pct": 0
+      },
+      {
+        "date": "2026-12-25",
+        "close": 8.47,
+        "pct": 10
+      }
+    ],
+    "cur_price": 8.47,
     "cur_pct": 0
   }
 ]
