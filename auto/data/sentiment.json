@@ -966,5 +966,16 @@
     "upCount": 1924,
     "downCount": 3185,
     "sentiment": "冰点"
+  },
+  {
+    "date": "2026-12-28",
+    "limitUp": 44,
+    "limitDown": 46,
+    "topBoard": 3,
+    "ratio": 0.6,
+    "amount": 11346.11,
+    "upCount": 1924,
+    "downCount": 3185,
+    "sentiment": "冰点"
   }
 ]
