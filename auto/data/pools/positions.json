@@ -75,11 +75,11 @@
     "buy_price": 8.47,
     "stop": 8.05,
     "target": 9.32,
-    "status": "持有中",
-    "sell_date": null,
-    "sell_price": null,
-    "return_pct": null,
-    "days_held": 4,
+    "status": "已止盈",
+    "sell_date": "2026-12-25",
+    "sell_price": 9.32,
+    "return_pct": 10.04,
+    "days_held": 5,
     "history": [
       {
         "date": "2026-12-24",
@@ -93,6 +93,30 @@
       }
     ],
     "cur_price": 8.47,
+    "cur_pct": 0,
+    "verdict": "止盈卖出（收盘价≥目标价 9.32）"
+  },
+  {
+    "code": "002104",
+    "name": "恒宝股份",
+    "sector": "通信设备",
+    "rec_date": "2026-12-25",
+    "buy_price": 12.45,
+    "stop": 11.83,
+    "target": 13.7,
+    "status": "持有中",
+    "sell_date": null,
+    "sell_price": null,
+    "return_pct": null,
+    "days_held": 1,
+    "history": [
+      {
+        "date": "2026-12-25",
+        "close": 12.45,
+        "pct": 0
+      }
+    ],
+    "cur_price": 12.45,
     "cur_pct": 0
   }
 ]

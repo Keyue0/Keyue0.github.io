@@ -961,10 +961,10 @@
     "limitUp": 24,
     "limitDown": 66,
     "topBoard": 4,
-    "ratio": 0.16,
-    "amount": 12264.97,
-    "upCount": 725,
-    "downCount": 4508,
+    "ratio": 0.6,
+    "amount": 11346.11,
+    "upCount": 1924,
+    "downCount": 3185,
     "sentiment": "冰点"
   }
 ]
