@@ -7,11 +7,11 @@
     "buy_price": 12.45,
     "stop": 11.83,
     "target": 13.7,
-    "status": "持有中",
-    "sell_date": null,
-    "sell_price": null,
-    "return_pct": null,
-    "days_held": 3,
+    "status": "到期平仓",
+    "sell_date": "2026-12-28",
+    "sell_price": 12.78,
+    "return_pct": 2.65,
+    "days_held": 5,
     "history": [
       {
         "date": "2026-12-25",
@@ -24,17 +24,18 @@
         "pct": -7.3
       }
     ],
-    "cur_price": 12.45,
-    "cur_pct": 0
+    "cur_price": 12.78,
+    "cur_pct": 2.65,
+    "verdict": "到期平仓（持有 5 日未触发止损/目标）"
   },
   {
-    "code": "002491",
-    "name": "通鼎互联",
-    "sector": "通信设备",
+    "code": "000837",
+    "name": "秦川机床",
+    "sector": "通用设备",
     "rec_date": "2026-12-28",
-    "buy_price": 12.31,
-    "stop": 11.69,
-    "target": 13.54,
+    "buy_price": 16.08,
+    "stop": 15.28,
+    "target": 17.69,
     "status": "持有中",
     "sell_date": null,
     "sell_price": null,
@@ -43,11 +44,34 @@
     "history": [
       {
         "date": "2026-12-28",
-        "close": 12.31,
+        "close": 16.08,
         "pct": 0
       }
     ],
-    "cur_price": 12.31,
+    "cur_price": 16.08,
+    "cur_pct": 0
+  },
+  {
+    "code": "301053",
+    "name": "远信工业",
+    "sector": "专用设备",
+    "rec_date": "2026-12-28",
+    "buy_price": 23.78,
+    "stop": 22.59,
+    "target": 26.16,
+    "status": "持有中",
+    "sell_date": null,
+    "sell_price": null,
+    "return_pct": null,
+    "days_held": 1,
+    "history": [
+      {
+        "date": "2026-12-28",
+        "close": 23.78,
+        "pct": 0
+      }
+    ],
+    "cur_price": 23.78,
     "cur_pct": 0
   }
 ]

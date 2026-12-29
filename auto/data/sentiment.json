@@ -961,10 +961,10 @@
     "limitUp": 24,
     "limitDown": 66,
     "topBoard": 4,
-    "ratio": 0.6,
-    "amount": 11346.11,
-    "upCount": 1924,
-    "downCount": 3185,
+    "ratio": 1.86,
+    "amount": 11645.6,
+    "upCount": 3345,
+    "downCount": 1796,
     "sentiment": "冰点"
   },
   {
@@ -972,10 +972,10 @@
     "limitUp": 44,
     "limitDown": 46,
     "topBoard": 3,
-    "ratio": 0.6,
-    "amount": 11346.11,
-    "upCount": 1924,
-    "downCount": 3185,
+    "ratio": 1.86,
+    "amount": 11645.6,
+    "upCount": 3345,
+    "downCount": 1796,
     "sentiment": "冰点"
   }
 ]
