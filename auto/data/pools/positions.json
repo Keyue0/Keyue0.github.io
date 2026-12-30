@@ -1,61 +1,5 @@
 [
   {
-    "code": "000837",
-    "name": "秦川机床",
-    "sector": "通用设备",
-    "rec_date": "2026-12-28",
-    "buy_price": 16.08,
-    "stop": 15.28,
-    "target": 17.69,
-    "status": "持有中",
-    "sell_date": null,
-    "sell_price": null,
-    "return_pct": null,
-    "days_held": 3,
-    "history": [
-      {
-        "date": "2026-12-28",
-        "close": 16.08,
-        "pct": 0
-      },
-      {
-        "date": "2026-12-29",
-        "close": 16.08,
-        "pct": 9.99
-      }
-    ],
-    "cur_price": 16.08,
-    "cur_pct": 0
-  },
-  {
-    "code": "301053",
-    "name": "远信工业",
-    "sector": "专用设备",
-    "rec_date": "2026-12-28",
-    "buy_price": 23.78,
-    "stop": 22.59,
-    "target": 26.16,
-    "status": "持有中",
-    "sell_date": null,
-    "sell_price": null,
-    "return_pct": null,
-    "days_held": 3,
-    "history": [
-      {
-        "date": "2026-12-28",
-        "close": 23.78,
-        "pct": 0
-      },
-      {
-        "date": "2026-12-29",
-        "close": 23.78,
-        "pct": 7.46
-      }
-    ],
-    "cur_price": 23.78,
-    "cur_pct": 0
-  },
-  {
     "code": "688635",
     "name": "长进光子",
     "sector": "通信设备",
@@ -67,7 +11,7 @@
     "sell_date": null,
     "sell_price": null,
     "return_pct": null,
-    "days_held": 2,
+    "days_held": 4,
     "history": [
       {
         "date": "2026-12-28",
@@ -78,19 +22,24 @@
         "date": "2026-12-29",
         "close": 165.07,
         "pct": 4.96
+      },
+      {
+        "date": "2026-12-30",
+        "close": 160,
+        "pct": -3.07
       }
     ],
-    "cur_price": 165.07,
-    "cur_pct": 0
+    "cur_price": 160,
+    "cur_pct": -3.07
   },
   {
-    "code": "002583",
-    "name": "海能达",
-    "sector": "通信设备",
-    "rec_date": "2026-12-29",
-    "buy_price": 9.94,
-    "stop": 9.44,
-    "target": 10.93,
+    "code": "600241",
+    "name": "时代万恒",
+    "sector": "电池",
+    "rec_date": "2026-12-30",
+    "buy_price": 7.63,
+    "stop": 7.25,
+    "target": 8.39,
     "status": "持有中",
     "sell_date": null,
     "sell_price": null,
@@ -98,12 +47,12 @@
     "days_held": 1,
     "history": [
       {
-        "date": "2026-12-29",
-        "close": 9.94,
+        "date": "2026-12-30",
+        "close": 7.63,
         "pct": 0
       }
     ],
-    "cur_price": 9.94,
+    "cur_price": 7.63,
     "cur_pct": 0
   }
 ]
