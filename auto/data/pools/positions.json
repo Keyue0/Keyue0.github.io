@@ -1,38 +1,5 @@
 [
   {
-    "code": "688635",
-    "name": "长进光子",
-    "sector": "通信设备",
-    "rec_date": "2026-12-28",
-    "buy_price": 165.07,
-    "stop": 156.82,
-    "target": 181.58,
-    "status": "持有中",
-    "sell_date": null,
-    "sell_price": null,
-    "return_pct": null,
-    "days_held": 4,
-    "history": [
-      {
-        "date": "2026-12-28",
-        "close": 165.07,
-        "pct": 0
-      },
-      {
-        "date": "2026-12-29",
-        "close": 165.07,
-        "pct": 4.96
-      },
-      {
-        "date": "2026-12-30",
-        "close": 160,
-        "pct": -3.07
-      }
-    ],
-    "cur_price": 160,
-    "cur_pct": -3.07
-  },
-  {
     "code": "600241",
     "name": "时代万恒",
     "sector": "电池",
@@ -44,12 +11,17 @@
     "sell_date": null,
     "sell_price": null,
     "return_pct": null,
-    "days_held": 1,
+    "days_held": 3,
     "history": [
       {
         "date": "2026-12-30",
         "close": 7.63,
         "pct": 0
+      },
+      {
+        "date": "2026-12-29",
+        "close": 7.63,
+        "pct": 9.94
       }
     ],
     "cur_price": 7.63,
