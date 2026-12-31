@@ -45,7 +45,7 @@
     "sell_date": null,
     "sell_price": null,
     "return_pct": null,
-    "days_held": 2,
+    "days_held": 3,
     "history": [
       {
         "date": "2026-12-30",
@@ -73,12 +73,17 @@
     "sell_date": null,
     "sell_price": null,
     "return_pct": null,
-    "days_held": 1,
+    "days_held": 2,
     "history": [
       {
         "date": "2026-12-31",
         "close": 49.91,
         "pct": 0
+      },
+      {
+        "date": "2026-12-30",
+        "close": 49.91,
+        "pct": 10.01
       }
     ],
     "cur_price": 49.91,
