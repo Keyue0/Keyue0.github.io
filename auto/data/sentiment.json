@@ -994,10 +994,21 @@
     "limitUp": 41,
     "limitDown": 47,
     "topBoard": 3,
-    "ratio": 0.34,
-    "amount": 12502.06,
-    "upCount": 1334,
-    "downCount": 3876,
+    "ratio": 6.43,
+    "amount": 13093.82,
+    "upCount": 4484,
+    "downCount": 697,
     "sentiment": "冰点"
+  },
+  {
+    "date": "2026-12-31",
+    "limitUp": 77,
+    "limitDown": 16,
+    "topBoard": 3,
+    "ratio": 6.43,
+    "amount": 13093.82,
+    "upCount": 4484,
+    "downCount": 697,
+    "sentiment": "修复"
   }
 ]
